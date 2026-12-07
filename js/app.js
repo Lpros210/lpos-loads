@@ -6,7 +6,7 @@
      Single source of truth is tools/site_config.py (PHONE_E164) — the static JSON-LD in every
      page's <script type="application/ld+json"> blocks is generated from that file by
      tools/gen_seo.py. This constant has no build step, so keep it matching PHONE_E164 by hand. */
-  const WHATSAPP = "19569966545";
+  const WHATSAPP = "13239613868";
   /* ANALYTICS: GA4 property "www.lpros.com - GA4" (existing, verified live 2026-10-10). Meta Pixel / Google Ads
      conversion IDs: none confirmed yet (see outputs/continuous-cto/TRACKING_IDS_CHECK_2026-10-10.md); set them here when chosen. */
   const TRACKING = { GA4_ID: "G-X6LHSY1HBH", META_PIXEL_ID: "", GOOGLE_ADS_ID: "" };
