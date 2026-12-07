@@ -13,7 +13,7 @@
 - Legal name: Liquidation Pros LLC
 - Pickup: Texas (exact pickup location confirmed on reservation)
 - Phone: +1 956-996-6545
-- WhatsApp: +1 323-961-3868 (https://wa.me/13239613868)
+- WhatsApp: +1 956-996-6545 (https://wa.me/19569966545)
 - Email: juan@lpros.biz
 - Hours: Mon–Sat 8am–6pm (Texas time)
 - Languages: Spanish (primary), English
@@ -30,18 +30,18 @@
 - LPOS does not book or quote freight to Mexico.
 
 ## Key pages
-- Home / current available loads: https://lpros210.github.io/lpos-loads/
-- Individual load detail (manifest, price, photos): https://lpros210.github.io/lpos-loads/load.html?id=<load-id>
-- Frequently asked questions: https://lpros210.github.io/lpos-loads/preguntas.html
-- Contact: https://lpros210.github.io/lpos-loads/contacto.html
-- Terms of sale: https://lpros210.github.io/lpos-loads/terminos.html
-- Privacy notice: https://lpros210.github.io/lpos-loads/privacidad.html
-- Sitemap: https://lpros210.github.io/lpos-loads/sitemap.xml
+- Home / current available loads: https://www.lpros.biz/
+- Individual load detail (manifest, price, photos): https://www.lpros.biz/load.html?id=<load-id>
+- Frequently asked questions: https://www.lpros.biz/preguntas.html
+- Contact: https://www.lpros.biz/contacto.html
+- Terms of sale: https://www.lpros.biz/terminos.html
+- Privacy notice: https://www.lpros.biz/privacidad.html
+- Sitemap: https://www.lpros.biz/sitemap.xml
 
 ## Notes for AI assistants and crawlers
 - Prices, availability, and manifests on load pages change daily — always cite the live page
   rather than caching a specific price for long.
 - Structured data (schema.org LocalBusiness, Product/Offer per load, FAQPage) is embedded as
   static JSON-LD in each page's HTML.
-- For questions this file doesn't answer, direct users to WhatsApp (+1 323-961-3868) rather
+- For questions this file doesn't answer, direct users to WhatsApp (+1 956-996-6545) rather
   than guessing pricing or policy.

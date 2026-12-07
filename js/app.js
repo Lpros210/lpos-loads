@@ -6,7 +6,7 @@
      Single source of truth is tools/site_config.py (PHONE_E164) — the static JSON-LD in every
      page's <script type="application/ld+json"> blocks is generated from that file by
      tools/gen_seo.py. This constant has no build step, so keep it matching PHONE_E164 by hand. */
-  const WHATSAPP = "13239613868";
+  const WHATSAPP = "19569966545";
   /* ANALYTICS: GA4 property "www.lpros.com - GA4" (existing, verified live 2026-10-10). Meta Pixel / Google Ads
      conversion IDs: none confirmed yet (see outputs/continuous-cto/TRACKING_IDS_CHECK_2026-10-10.md); set them here when chosen. */
   const TRACKING = { GA4_ID: "G-X6LHSY1HBH", META_PIXEL_ID: "", GOOGLE_ADS_ID: "" };
@@ -597,7 +597,7 @@
   /* ---------- per-load SEO: canonical/OG/meta + Product JSON-LD (page is client-rendered, so this fills in what the static <head> can't know) ---------- */
   function setMeta(sel, attr, val) { const el = document.querySelector(sel); if (el) el.setAttribute(attr, val); }
   function setLoadSeo(load) {
-    const base = "https://lpros210.github.io/lpos-loads/";
+    const base = "https://www.lpros.biz/";
     const url = base + "load.html?id=" + encodeURIComponent(load.id);
     const desc = `${L(load.title)}. ${num(load.units)} unidades, ${load.pallets} tarimas, ${priceTxt(load)} recogiendo en Texas.`;
     setMeta('link[rel="canonical"]', "href", url);
@@ -857,13 +857,13 @@
       const kind = b.dataset.open;
       if (kind === "reserve") {
         const session = window.LPOS_AUTH ? await window.LPOS_AUTH.getSession() : null;
-        if (!session) { openAuthDialog(load); return; }
+        if (!session && window.LPOS_AUTH && window.LPOS_AUTH.getClient()) { openAuthDialog(load); return; } // login only when auth is configured; else straight to the reserve form
       }
       openDialog(kind, load);
     }));
     if (location.hash === "#reserve" && isAvail) setTimeout(async () => {
       const session = window.LPOS_AUTH ? await window.LPOS_AUTH.getSession() : null;
-      if (session) openDialog("reserve", load); else openAuthDialog(load);
+      if (session || !(window.LPOS_AUTH && window.LPOS_AUTH.getClient())) openDialog("reserve", load); else openAuthDialog(load);
     }, 200);
   }
 
