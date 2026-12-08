@@ -300,6 +300,15 @@ dialog .dlg-body { padding: 1.1rem; max-height: 75vh; overflow: auto; }
 .src-card h3 { margin: .15rem 0 .4rem; }
 .src-card p { margin: 0; color: var(--ink-2); font-size: .95rem; }
 .sourcing-note { color: var(--muted); max-width: 60ch; margin: 1rem 0; }
+/* 12-08 standing offer (empty inventory) */
+.offer-card { display: grid; gap: 1rem 2rem; grid-template-columns: 1fr; border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: var(--radius); background: var(--bg-2); padding: 1.25rem 1.25rem; margin-bottom: 1.75rem; }
+@media (min-width: 900px) { .offer-card { grid-template-columns: 1fr 1.3fr; align-items: start; } .offer-cta { grid-column: 1 / -1; } }
+.offer-card h3 { margin: .6rem 0 .35rem; font-size: 1.25rem; }
+.offer-price { font-size: 2rem; font-weight: 850; letter-spacing: -.02em; line-height: 1.1; }
+.offer-price small { font-size: .9rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.offer-card ul { margin: 0; padding-left: 1.1rem; color: var(--ink-2); }
+.offer-card li { margin: .2rem 0; }
+.offer-cta { display: flex; flex-wrap: wrap; gap: .6rem; }
 
 /* 320px phones: grid tracks must be allowed to shrink below their content width */
 @media (max-width: 559px) { .form .row { grid-template-columns: minmax(0, 1fr); } }

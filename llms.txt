@@ -22,6 +22,9 @@
 - Full truckloads of big-box retail general-merchandise returns/overstock, fixed price, sold
   with a real manifest (categories, unit counts, retail value) shown before purchase.
 - We do not warehouse inventory — available loads rotate as new trucks arrive.
+- Standing offer: full truckload from a major US big-box retailer, USD 13,000 + shipping per truck,
+  21 to 27 pallets. We send the manifests of the trucks available that week on WhatsApp; the buyer
+  picks one and pays in full before release.
 - We do not disclose which retailer or supplier a load came from; buyers are shown condition,
   category breakdown, and manifest data instead.
 

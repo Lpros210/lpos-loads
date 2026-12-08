@@ -488,7 +488,7 @@
   function isBorderPickup(load) { return false; } // pickup city unconfirmed per load; generic Texas copy only
 
   // R3754: empty-inventory state. Shown only when no load is "available".
-  // Generic load types, no prices, no retailer names, no order numbers: nothing here is an offer.
+  // Generic load types below the standing offer: no prices, no retailer names, no order numbers.
   function sourcingNext() {
     const es = lang === "es";
     const items = es ? [
@@ -500,11 +500,25 @@
       ["Full truckload", "Mixed, with manifest", "A truckload with a per-pallet item list, so you buy knowing what is inside. 23 to 27 pallets."],
       ["Loose pallets", "Clothing and shoes", "Lots of 2 to 10 pallets of apparel, kids wear and shoes, sold by the piece or by the pallet."]
     ];
-    const head = es ? "Hoy no hay cargas disponibles. Esto es lo que estamos buscando:" : "No loads available today. This is what we are sourcing:";
+    const head = es ? "También estamos buscando:" : "We are also sourcing:";
     const tag = es ? "En búsqueda" : "Sourcing";
     const note = es ? "Aún no son ofertas ni tienen precio. Las cargas se venden rápido: deje su WhatsApp y le avisamos antes de publicarlas." : "These are not offers yet and have no price. Loads sell fast: leave your WhatsApp and we message you before they are posted.";
     const cta = es ? "Avíseme de la próxima carga" : "Notify me of the next load";
-    return `<div class="sourcing"><p class="sourcing-head">${head}</p><div class="sourcing-grid">` +
+    // 12-08: standing offer (Juan's flat list price, 11-20: $13,000 + shipping per big-box truckload). Sell first: buyer picks from the
+    // manifests we send on WhatsApp, pays in full, then the truck is his. No specific truck is promised here.
+    const o = es ? {
+      k: "Oferta permanente", h: "Tráiler completo de gran tienda de EE. UU.", price: "USD 13,000", per: "+ flete, por tráiler",
+      pts: ["21 a 27 tarimas, normalmente 9,000 a 18,000 piezas", "Devoluciones y sobrantes: ropa, juguetes, hogar, electrónicos y belleza (muchos tráileres traen 40% a 55% de ropa)", "Le mandamos los manifiestos de los tráileres disponibles esta semana; usted escoge", "Es suyo cuando su pago completo llega al banco. Recoja en Texas o le cotizamos flete en EE. UU."],
+      wa: "Hola, quiero ver los manifiestos de los tráileres disponibles esta semana (USD 13,000 + flete).", cta: "Pedir manifiestos por WhatsApp", call: "Llamar"
+    } : {
+      k: "Standing offer", h: "Full truckload from a major US big-box retailer", price: "USD 13,000", per: "+ shipping, per truckload",
+      pts: ["21 to 27 pallets, usually 9,000 to 18,000 pieces", "Returns and overstock: clothing, toys, home, electronics and beauty (many trucks run 40% to 55% clothing)", "We send you the manifests of the trucks available this week; you pick one", "It is yours once your full payment lands. Pick up in Texas or we quote US freight."],
+      wa: "Hi, please send the manifests of the trucks available this week (USD 13,000 + shipping).", cta: "Get manifests on WhatsApp", call: "Call"
+    };
+    const offer = `<article class="offer-card"><div><span class="pill pill-live">${o.k}</span><h3>${o.h}</h3><div class="offer-price">${o.price} <small>${o.per}</small></div></div>
+      <ul>${o.pts.map((x) => `<li>${x}</li>`).join("")}</ul>
+      <div class="offer-cta"><a class="btn btn-wa" href="${waLink(o.wa)}" target="_blank" rel="noopener">${o.cta}</a><a class="btn btn-line" href="tel:+19569966545">${o.call} +1 (956) 996-6545</a></div></article>`;
+    return `<div class="sourcing">${offer}<p class="sourcing-head">${head}</p><div class="sourcing-grid">` +
       items.map((i) => `<article class="src-card"><span class="pill pill-warn">${tag}</span><div class="src-kind">${i[0]}</div><h3>${i[1]}</h3><p>${i[2]}</p></article>`).join("") +
       `</div><p class="sourcing-note">${note}</p>
       <form class="form notify-form" novalidate>
@@ -568,7 +582,7 @@
       else { renderTools(live, g); }
     }
     bindNotify();
-    { const sec = document.getElementById("loads"); if (sec) { const pl = sec.querySelector(".sec-head .pill-live"), sp = sec.querySelector(".sec-head p"); if (pl) pl.style.display = avail.length ? "" : "none"; if (sp && !avail.length) sp.textContent = lang === "es" ? "Próximamente" : "Coming up"; } } // R3754: no green "Disponible" pill / fixed-price copy over an empty list
+    { const sec = document.getElementById("loads"); if (sec) { const pl = sec.querySelector(".sec-head .pill-live"), sp = sec.querySelector(".sec-head p"); if (pl) pl.style.display = avail.length ? "" : "none"; if (sp && !avail.length) sp.textContent = lang === "es" ? "Tráileres a precio fijo: le mandamos los manifiestos de esta semana." : "Fixed-price truckloads: we send you this week's manifests."; } } // R3754: no green "Disponible" pill / fixed-price copy over an empty list
     const s = document.getElementById("sold-grid");
     if (s) s.innerHTML = sold.map(card).join(""); { const ss = document.getElementById("sold"); if (ss) ss.hidden = !sold.length; }
     const az = document.getElementById("returns-grid");
@@ -584,7 +598,9 @@
         if (hp) hp.innerHTML = `<div class="hp-k">${esc(t("hp_k"))}</div><div class="hp-price">${esc(money(pr.price_pickup))} <small>${esc(t("hp_per"))}</small></div>
           <div class="hp-meta"><div><b>${esc(num(pr.units))}</b><span>${esc(t("hp_units"))}</span></div><div><b>${esc(pr.pallets)}</b><span>${esc(t("hp_pallets"))}</span></div><div><b>${esc(puTxt)}</b><span>${esc(t("hp_unit"))}</span></div></div>
           <a class="btn btn-red" href="load.html?id=${encodeURIComponent(pr.id)}">${esc(t("hp_cta"))}</a><p class="hp-note">${esc(t("hp_note"))}</p>`;
-      } else if (hp) hp.innerHTML = "";
+      } else if (hp) hp.innerHTML = lang === "es" /* 12-08: no listed loads, show the standing offer instead of an empty panel */
+        ? `<div class="hp-k">Oferta permanente</div><div class="hp-price">USD 13,000 <small>+ flete, por tráiler</small></div><p class="hp-note" style="font-size:.95rem;color:var(--ink-2)">Tráiler completo de gran tienda de EE. UU., 21 a 27 tarimas. Le mandamos los manifiestos de esta semana; usted escoge.</p><a class="btn btn-red" href="#loads">Ver la oferta</a>`
+        : `<div class="hp-k">Standing offer</div><div class="hp-price">USD 13,000 <small>+ shipping, per truckload</small></div><p class="hp-note" style="font-size:.95rem;color:var(--ink-2)">Full truckload from a major US big-box retailer, 21 to 27 pallets. We send you this week's manifests; you pick.</p><a class="btn btn-red" href="#loads">See the offer</a>`;
       { const fc = fp && fp.closest(".facts"); if (fc) fc.style.display = pr ? "" : "none"; } /* no dashes in the hero when nothing is available */
     }
     const hp = document.getElementById("hero-photo");

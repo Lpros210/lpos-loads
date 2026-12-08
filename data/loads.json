@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-11-05",
+    "generated": "2026-12-08",
     "public": true,
     "inventory_sheet": "2026-11-05"
   },
@@ -9,7 +9,7 @@
     "phone_display": "+1 (956) 996-6545",
     "email": "juan@lpros.biz",
     "leads_email": "leads@lpros.biz",
-    "address": "Texas",
+    "address": "709 W Joe Pate Blvd, Hidalgo, TX 78557",
     "hours": {
       "es": "Lun–Sáb 8am–6pm (hora de Texas)",
       "en": "Mon–Sat 8am–6pm (Texas time)"
@@ -1912,7 +1912,7 @@
         "es": "Tráiler completo · Mixto con mucha ropa",
         "en": "Full Truckload · Mixed, clothing-heavy"
       },
-      "status": "available",
+      "status": "sold",
       "sold_verified": false,
       "units": 9195,
       "pallets": "26",
@@ -1993,7 +1993,7 @@
         "es": "Tráiler completo · Mixto con mucha ropa",
         "en": "Full Truckload · Mixed, clothing-heavy"
       },
-      "status": "available",
+      "status": "sold",
       "sold_verified": false,
       "units": 9436,
       "pallets": "26",
@@ -2074,7 +2074,7 @@
         "es": "Tráiler completo · Mercancía general mixta",
         "en": "Full Truckload · Mixed General Merchandise"
       },
-      "status": "available",
+      "status": "sold",
       "sold_verified": false,
       "units": 11672,
       "pallets": "26",
@@ -2155,7 +2155,7 @@
         "es": "Tráiler completo · Mixto con mucha ropa",
         "en": "Full Truckload · Mixed, clothing-heavy"
       },
-      "status": "available",
+      "status": "sold",
       "sold_verified": false,
       "units": 10223,
       "pallets": "26",
@@ -2236,7 +2236,7 @@
         "es": "Tráiler completo · Mixto con mucha ropa",
         "en": "Full Truckload · Mixed, clothing-heavy"
       },
-      "status": "available",
+      "status": "sold",
       "sold_verified": false,
       "units": 11349,
       "pallets": "26",
