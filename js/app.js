@@ -37,7 +37,7 @@
       nav_quote: "Cotizar envío",
       lead_h2: "Entre a la lista de compradores", lead_sub: "Las cargas nuevas se avisan primero a la lista. Déjenos su WhatsApp y le escribimos cuando llegue algo que le sirva.",
       f_wa: "WhatsApp", f_buy: "Qué compra", lead_submit: "Entrar a la lista",
-      su_h2: "Reciba las cargas nuevas por correo", su_sub: "Un correo corto con las cargas disponibles. Sin spam: se da de baja cuando quiera.",
+      su_h2: "Avíseme de cargas nuevas", su_sub: "Un correo corto con las cargas disponibles. Sin spam: se da de baja cuando quiera.",
       su_name: "Nombre", su_email: "Correo", su_wa: "WhatsApp (opcional)", su_type: "Tipo de comprador", su_interests: "Qué le interesa", su_lang: "Idioma preferido",
       su_t_pallet: "Revendedor de tarimas", su_t_flea: "Pulga / tianguis", su_t_online: "Revendedor en línea", su_t_mx: "Comprador en México", su_t_other: "Otro",
       su_i_cloth: "Mucha ropa", su_i_gm: "Mercancía general", su_i_elec: "Electrónicos", su_i_shoes: "Zapatos", su_i_home: "Hogar y muebles",
@@ -57,10 +57,10 @@
       q_copy: "Copiar resumen", q_copied: "Copiado ✓",
       q_wa: "Cotización oficial en 1 hora por WhatsApp", q_wa_p: "En esta carga el flete lo arregla el comprador con su propio transportista. Si necesita cotización de entrega, le confirmamos el precio en 1 hora en horario de oficina.",
       q_wa_lpos_p: "¿Prefiere que lo coticemos nosotros? Escríbanos y le respondemos en 1 hora.",
-      nav_loads: "Cargas", nav_how: "Cómo funciona", nav_waitlist: "Lista de espera", nav_guide: "Guía", nav_faq: "Preguntas", nav_contact: "Contacto",
+      nav_alerts: "Avisos", nav_loads: "Cargas", nav_how: "Cómo funciona", nav_waitlist: "Lista de espera", nav_guide: "Guía", nav_faq: "Preguntas", nav_contact: "Contacto",
       hero_eyebrow: "Mayorista B2B · Texas",
-      hero_h1: "Compre tráileres completos de mercancía de liquidación. Vea qué trae antes de pagar.",
-      hero_lead: "Escoja una carga, vea qué trae, pague y recoja en Texas. Precio fijo por tráiler, sin subastas.",
+      hero_h1: "Tráileres completos. USD 13,000 + flete.",
+      hero_lead: "Salen del área de San Antonio, TX. Vea el manifiesto y compre por WhatsApp.",
       hero_cta_how: "Cómo funciona", fact_from: "desde, por tráiler completo", fact_unit: "por unidad, en la carga más barata",
       hp_k: "Carga de menor precio ahora", hp_units: "unidades", hp_pallets: "tarimas", hp_unit: "por unidad", hp_cta: "Ver esta carga", hp_per: "por tráiler",
       hp_note: "Precio con recogida en Texas, sin flete. Devoluciones y sobrantes, se vende como está.",
@@ -74,18 +74,18 @@
       gate_submit: "Pedir acceso gratis",
       gate_done: "Listo. Recibimos su solicitud y le desbloquearemos el manifiesto completo de esta carga. Le avisamos por correo; todavía no hay inicio de sesión.",
       su_err_rate: "Demasiados envíos seguidos. Intente de nuevo en unos minutos.", ts_err: "Complete la verificación de seguridad.",
-      hero_cta_loads: "Ver cargas disponibles", hero_cta_wait: "Entrar a la lista de espera",
+      hero_cta_loads: "Ver cargas disponibles", hero_cta_wait: "Avisarme de cargas nuevas",
       fact_loads: "cargas disponibles", fact_window: "precio fijo por tráiler", fact_border: "recoja con su transportista",
       hero_caption: "Tráiler de muestra: foto real de un tráiler que recibimos (mayo 2026).",
       trust_noauction: "Sin subastas — usted decide", trust_flatprice: "Precio fijo antes de comprometerse",
       trust_manifest: "Manifiesto real, no plantilla", trust_whatsapp: "Respuesta directa por WhatsApp",
-      receiving_h: "Así recibimos las cargas", receiving_sub: "Video real de nuestra bodega, sin editar. No corresponde a una carga específica de la lista.",
+      receiving_h: "Así recibimos las cargas", receiving_sub: "Video real de nuestra bodega. No corresponde a una carga específica de la lista.",
       receiving_play: "Toque para reproducir",
       loads_h2: "Cargas disponibles", loads_sub: "Precio fijo por tráiler completo. Reserve o compre; primero en reservar, primero en cargar.",
       loads_sold_h2: "Vendidas recientemente", loads_sold_sub: "Para que vea lo que normalmente llega.",
       status_available: "Disponible", status_sold: "Vendida", status_reserved: "Reservada", status_on_hold: "En espera", status_pending: "Pendiente",
       units: "Unidades", pallets: "Tarimas", location: "Ubicación", weight: "Peso aprox.", condition: "Condición",
-      price_pickup: "Precio recogiendo en Texas", price_pickup_short: "recogiendo en TX", per_unit: "por unidad",
+      price_pickup: "+ flete · sale del área de San Antonio, TX", price_pickup_short: "+ flete", per_unit: "por unidad",
       delivered_quote: "Puesto en su bodega: cotizamos", see_load: "Ver carga", reserve: "Reservar", buy: "Comprar ahora", quote: "Cotizar flete",
       photo_pending: "Fotos pendientes", photo_pending_sub: "Se toman cuando el tráiler llega. Pídalas por WhatsApp.", photo_none_sample: "Sin fotos de muestra todavía.",
       photo_next_h: "Fotos del próximo tráiler", photo_next_sub: "Aún no tenemos fotos de muestra de esta línea. Le enviamos fotos reales del próximo tráiler por WhatsApp en cuanto llega.", photo_next_cta: "Pedir fotos por WhatsApp",
@@ -149,7 +149,7 @@
       term_payment_h: "Pago antes de liberar la carga", term_payment_p: "La mercancía se libera para recolección o envío hasta confirmar el pago completo.",
       contactp_h1: "Contacto", contactp_lead: "Hablamos español e inglés. WhatsApp es lo más rápido.",
       e404_h1: "Página no encontrada", e404_p: "El enlace puede estar mal escrito o la página ya no existe.", e404_cta: "Volver al inicio",
-      back: "Todas las cargas", ref: "Ref.", listed: "Llegó", sale_window: "Primero en reservar", window_note: "Primero en reservar, primero en cargar.",
+      back: "Todas las cargas", ref: "Ref.", listed: "Publicada", sale_window: "Primero en reservar", window_note: "Primero en reservar, primero en cargar.",
       condition_h: "Condición", manifest_h: "Manifiesto", photos_h: "Fotos del tráiler",
       manifest_pending: "El manifiesto completo (CSV del vendedor) está disponible. Pídalo por WhatsApp con la referencia de la carga; el desglose por categoría se mostrará aquí cuando lo importemos.",
       manifest_none: "Esta carga se vendió sin manifiesto por categoría. Categorías vistas en el tráiler:",
@@ -173,8 +173,8 @@
       pending_banner: "Esta carga ya está reservada/vendida y no está disponible por ahora. Entre a la lista de espera para la siguiente.",
       err_required: "Faltan datos obligatorios.",
       any: "Cualquiera",
-      see_manifest: "Ver lote y manifiesto",
-      st_price: "Precio", st_retail: "Valor de tienda", st_pct: "% del valor", st_pieces: "Piezas", st_pallets: "Tarimas", st_clothing: "Ropa", st_ppp: "Por pieza",
+      buy_wa: "Comprar por WhatsApp", see_manifest: "Ver manifiesto", f_cat: "Categoría", f_min: "Precio de tienda", f_all: "Todo", cat_shoes: "Zapatos", i_cat: "Categoría", isort_low: "Precio: menor a mayor",
+      st_price: "Precio + flete", st_retail: "Valor de tienda", st_pct: "% del valor", st_pieces: "Piezas", st_pallets: "Tarimas", st_clothing: "Ropa", st_ppp: "Por pieza",
       pallets_unm: "sin manifiesto", pallets_man: "con manifiesto", pcs: "piezas", pallets_l: "tarimas", per_piece: "por pieza",
       mix_clothing: "Ropa", mix_gm: "Mercancía general", mix_hba: "Salud y belleza", mix_food: "Alimentos", mix_other: "Otros",
       mix_clothing_l: "Ropa, calzado y accesorios", mix_gm_l: "Mercancía general (juguetes, hogar, otros)", mix_hba_l: "Salud, belleza y esenciales", mix_food_l: "Alimentos y bebidas", mix_other_l: "Sin clasificar",
@@ -182,8 +182,8 @@
       sort_new: "Más recientes", sort_price_asc: "Precio: menor a mayor", sort_price_desc: "Precio: mayor a menor", sort_pct_asc: "% del valor: menor primero", sort_cloth_desc: "Más ropa primero", sort_pieces_desc: "Más piezas primero",
       f_cloth_any: "Cualquiera", f_cloth_hi: "40% o más", f_cloth_lo: "Menos de 20%", f_man_any: "Cualquiera", f_man_item: "Con lista de artículos", f_man_none: "Sin manifiesto",
       mix_h: "Qué trae (por piezas)", mix_note: "Piezas por categoría, estimadas a partir de la descripción de cada artículo. Valor de tienda ≠ precio de reventa.",
-      pct_note: "% del valor = precio de las tarimas con manifiesto ÷ valor de tienda del manifiesto. Las tarimas sin manifiesto se cobran aparte ($450 c/u) y no entran en este %.",
-      items_h: "Lista de artículos", items_search: "Buscar artículo", items_search_ph: "Ej. zapatos, juguete", items_sort: "Ordenar", items_loading: "Cargando la lista…", items_error: "No se pudo cargar la lista. Pídala por WhatsApp.",
+      pct_note: "% del valor = precio del tráiler ÷ valor de tienda del manifiesto. Las tarimas sin manifiesto no entran en este %.",
+      items_h: "Lista de artículos", items_search: "Buscar artículo", items_search_ph: "Artículo o UPC", items_sort: "Ordenar", items_loading: "Cargando la lista…", items_error: "No se pudo cargar la lista. Pídala por WhatsApp.",
       isort_value: "Valor total", isort_unit: "Precio de tienda unitario", isort_qty: "Cantidad", isort_az: "A–Z",
       i_item: "Artículo", i_qty: "Cant.", i_unit: "Precio tienda", i_ext: "Valor total", i_showing: "Mostrando", i_of: "de", i_lines: "artículos", i_prev: "Anterior", i_next: "Siguiente", i_page: "Página", i_empty: "Ningún artículo coincide con la búsqueda.",
       items_sum: "líneas de artículo", unm_note: "Este tráiler no tiene manifiesto: se cobra por tarima ($450 c/u) y no hay lista de contenido. Se vende tal como llega.",
@@ -214,10 +214,10 @@
       q_copy: "Copy summary", q_copied: "Copied ✓",
       q_wa: "Official quote in 1 hour on WhatsApp", q_wa_p: "Freight on this load is arranged by the buyer with their own carrier. If you need a delivery quote, we confirm the price within 1 hour during office hours.",
       q_wa_lpos_p: "Prefer we quote it? Message us and we answer within 1 hour.",
-      nav_loads: "Loads", nav_how: "How it works", nav_waitlist: "Waitlist", nav_guide: "Guide", nav_faq: "FAQ", nav_contact: "Contact",
+      nav_alerts: "Alerts", nav_loads: "Loads", nav_how: "How it works", nav_waitlist: "Waitlist", nav_guide: "Guide", nav_faq: "FAQ", nav_contact: "Contact",
       hero_eyebrow: "B2B wholesaler · Texas",
-      hero_h1: "Buy full truckloads of liquidation merchandise. See what is inside before you pay.",
-      hero_lead: "Pick a load, see what is in it, pay, and pick up in Texas. Fixed price per truckload, no auctions.",
+      hero_h1: "Full truckloads. USD 13,000 + shipping.",
+      hero_lead: "Ships from the San Antonio, TX area. Check the manifest and buy on WhatsApp.",
       hero_cta_how: "How it works", fact_from: "from, per full truckload", fact_unit: "per unit, on the lowest-priced load",
       hp_k: "Lowest-priced load right now", hp_units: "units", hp_pallets: "pallets", hp_unit: "per unit", hp_cta: "View this load", hp_per: "per truckload",
       hp_note: "Texas pickup price, freight not included. Returns and overstock, sold as-is.",
@@ -231,18 +231,18 @@
       gate_submit: "Request free access",
       gate_done: "Done. We got your request and will unlock the full manifest for this load. We will email you; there is no login yet.",
       su_err_rate: "Too many submissions in a row. Please try again in a few minutes.", ts_err: "Please complete the security check.",
-      hero_cta_loads: "See available loads", hero_cta_wait: "Join the waitlist",
+      hero_cta_loads: "See available loads", hero_cta_wait: "Notify me of new loads",
       fact_loads: "loads available", fact_window: "fixed price per truckload", fact_border: "pickup with your own carrier",
       hero_caption: "Sample truck: real photo of a trailer we received (May 2026).",
       trust_noauction: "No auctions — you decide", trust_flatprice: "Flat price before you commit",
       trust_manifest: "Real manifest, not a template", trust_whatsapp: "Direct answers on WhatsApp",
-      receiving_h: "How we actually receive loads", receiving_sub: "Real, unedited video from our warehouse. Not footage of a specific load in the list below.",
+      receiving_h: "How we actually receive loads", receiving_sub: "Real video from our warehouse. Not footage of a specific load in the list below.",
       receiving_play: "Tap to play",
       loads_h2: "Available loads", loads_sub: "Fixed price per full truckload. Reserve or buy; first to reserve, first to load.",
       loads_sold_h2: "Recently sold", loads_sold_sub: "So you can see what usually comes in.",
       status_available: "Available", status_sold: "Sold", status_reserved: "Reserved", status_on_hold: "On hold", status_pending: "Pending",
       units: "Units", pallets: "Pallets", location: "Location", weight: "Approx. weight", condition: "Condition",
-      price_pickup: "Price picked up in Texas", price_pickup_short: "picked up in TX", per_unit: "per unit",
+      price_pickup: "+ shipping · ships from the San Antonio, TX area", price_pickup_short: "+ shipping", per_unit: "per unit",
       delivered_quote: "Delivered to your warehouse: we quote", see_load: "View load", reserve: "Reserve", buy: "Buy now", quote: "Shipping quote",
       photo_pending: "Photos pending", photo_pending_sub: "Taken when the trailer lands. Ask on WhatsApp.", photo_none_sample: "No sample photos yet.",
       photo_next_h: "Photos of the next trailer", photo_next_sub: "We don't have sample photos for this line yet. We'll send real photos of the next trailer over WhatsApp as soon as it lands.", photo_next_cta: "Ask for photos on WhatsApp",
@@ -306,7 +306,7 @@
       term_payment_h: "Payment before release", term_payment_p: "Merchandise is released for pickup or shipping only after payment is confirmed in full.",
       contactp_h1: "Contact", contactp_lead: "We speak Spanish and English. WhatsApp is fastest.",
       e404_h1: "Page not found", e404_p: "The link may be mistyped, or the page no longer exists.", e404_cta: "Back to home",
-      back: "All loads", ref: "Ref.", listed: "Landed", sale_window: "First to reserve", window_note: "First to reserve, first to load.",
+      back: "All loads", ref: "Ref.", listed: "Listed", sale_window: "First to reserve", window_note: "First to reserve, first to load.",
       condition_h: "Condition", manifest_h: "Manifest", photos_h: "Truck photos",
       manifest_pending: "The full manifest (seller CSV) is available. Ask on WhatsApp with the load reference; the category breakdown will show here once imported.",
       manifest_none: "This load sold without a category manifest. Categories seen in the truck:",
@@ -330,8 +330,8 @@
       pending_banner: "This load is reserved/sold and not available right now. Join the waitlist for the next one.",
       err_required: "Required fields are missing.",
       any: "Any",
-      see_manifest: "View lot & manifest",
-      st_price: "Price", st_retail: "Retail value", st_pct: "% of retail", st_pieces: "Pieces", st_pallets: "Pallets", st_clothing: "Clothing", st_ppp: "Per piece",
+      buy_wa: "Buy on WhatsApp", see_manifest: "View manifest", f_cat: "Category", f_min: "Retail price", f_all: "All", cat_shoes: "Shoes", i_cat: "Category", isort_low: "Price: low to high",
+      st_price: "Price + shipping", st_retail: "Retail value", st_pct: "% of retail", st_pieces: "Pieces", st_pallets: "Pallets", st_clothing: "Clothing", st_ppp: "Per piece",
       pallets_unm: "unmanifested", pallets_man: "manifested", pcs: "pieces", pallets_l: "pallets", per_piece: "per piece",
       mix_clothing: "Clothing", mix_gm: "General merch", mix_hba: "Health & beauty", mix_food: "Food", mix_other: "Other",
       mix_clothing_l: "Clothing, shoes & accessories", mix_gm_l: "General merchandise (toys, home, other)", mix_hba_l: "Health, beauty & essentials", mix_food_l: "Food & beverage", mix_other_l: "Unclassified",
@@ -339,8 +339,8 @@
       sort_new: "Newest", sort_price_asc: "Price: low to high", sort_price_desc: "Price: high to low", sort_pct_asc: "% of retail: lowest first", sort_cloth_desc: "Most clothing first", sort_pieces_desc: "Most pieces first",
       f_cloth_any: "Any", f_cloth_hi: "40% or more", f_cloth_lo: "Under 20%", f_man_any: "Any", f_man_item: "With item list", f_man_none: "Unmanifested",
       mix_h: "What's in it (by pieces)", mix_note: "Pieces per category, estimated from each item description. Retail value ≠ resale price.",
-      pct_note: "% of retail = price of the manifested pallets ÷ retail value of the manifest. Unmanifested pallets are priced separately ($450 each) and are not in this %.",
-      items_h: "Item list", items_search: "Search items", items_search_ph: "e.g. shoes, toy", items_sort: "Sort", items_loading: "Loading the item list…", items_error: "Could not load the item list. Ask for it on WhatsApp.",
+      pct_note: "% of retail = truckload price ÷ retail value of the manifest. Unmanifested pallets are not in this %.",
+      items_h: "Item list", items_search: "Search items", items_search_ph: "Item or UPC", items_sort: "Sort", items_loading: "Loading the item list…", items_error: "Could not load the item list. Ask for it on WhatsApp.",
       isort_value: "Total retail", isort_unit: "Unit retail", isort_qty: "Quantity", isort_az: "A–Z",
       i_item: "Item", i_qty: "Qty", i_unit: "Unit retail", i_ext: "Total retail", i_showing: "Showing", i_of: "of", i_lines: "items", i_prev: "Previous", i_next: "Next", i_page: "Page", i_empty: "No items match your search.",
       items_sum: "item lines", unm_note: "This truck has no manifest: it is priced per pallet ($450 each) and there is no item list. Sold as it arrives.",
@@ -354,7 +354,7 @@
   if (lang !== "en") lang = "es"; // Spanish-first default; EN only when the buyer chose it
   let DATA = null;
   const t = (k) => (T[lang] && T[lang][k]) || T.es[k] || k;
-  const pk = (l) => (l && l.location && l.location.city === "San Antonio") ? "FOB San Antonio, TX" : t("pickup_label"); /* per-load pickup text: FOB city when the load carries one */
+  const pk = (l) => (l && l.location && l.location.city === "San Antonio") ? (lang === "es" ? "Área de San Antonio, TX" : "San Antonio, TX area") : t("pickup_label");
   const L = (obj) => (obj && typeof obj === "object" ? (obj[lang] || obj.es || "") : (obj || ""));
   const priceTxt = (l) => l.price_pickup == null ? t("price_tbd") : (l.price_pickup % 1 ? money2(l.price_pickup) : money(l.price_pickup));
   const money = (n) => n == null ? "—" : new Intl.NumberFormat(lang === "es" ? "es-MX" : "en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(n);
@@ -420,7 +420,7 @@
     }
     const sm = sampleOf(load);
     if (sm && sm.photos.length) {
-      const p = sm.photos[0];
+      const p = sm.photos[(load.cover || 0) % sm.photos.length];
       return `<img src="${esc(p.src)}" alt="${esc(t("sample_note_card"))}: ${esc(L(p.alt))}" loading="lazy" width="1600" height="1200"><span class="pill pill-warn sample-badge">${esc(t("sample_badge"))}</span>`;
     }
     if (sm) {
@@ -456,6 +456,7 @@
     if (!st || !st.pieces) return `<dl class="stats stats-2">${pr("st-price", "st_price", esc(priceTxt(load)))}${pr("", "st_pallets", esc(load.pallets || "—"))}</dl>`;
     return `<dl class="stats">${pr("st-price", "st_price", esc(priceTxt(load)))}${pr("st-pct", "st_pct", esc(pct2(st.pct_retail)))}${pr("st-retail", "st_retail", esc(money(st.retail)))}</dl>`;
   }
+  const buyText = (l) => (lang === "es" ? "Hola, quiero comprar la carga " : "Hi, I want to buy load ") + l.id + " (USD 13,000 " + (lang === "es" ? "+ flete)." : "+ shipping).");
   function card(load) {
     const st = load.stats;
     const href = "load.html?id=" + encodeURIComponent(load.id);
@@ -465,7 +466,7 @@
       : `<span>${load.units ? `<b>${num(load.units)}</b> ${esc(t("pcs"))}` : ""}</span><span><b>${esc(palTxt)}</b></span>`;
     return `<article class="card lot">
       <a class="ph" href="${href}" aria-label="${esc(L(load.title))}">${photoBlock(load)}
-        <div class="tags">${statusPill(load)}${load.status === "available" ? `<span class="pill pill-red">${esc(t("sale_window"))}</span>` : ""}</div>
+        <div class="tags">${statusPill(load)}</div>
       </a>
       <div class="body">
         <div class="retailer">${esc(load.retailer)} · ${esc(t("ref"))} ${esc(load.id)}</div>
@@ -473,9 +474,10 @@
         ${statBlock(load)}
         ${mixBar(st, true)}
         <div class="lotmeta">${meta}</div>
-        <div class="cta-row">${load.status === "available"
-          ? `<a class="btn btn-red btn-sm" href="${href}">${esc(t("see_manifest"))}</a><a class="btn btn-line btn-sm" href="${href}#reserve">${esc(t("reserve"))}</a>`
-          : `<a class="btn btn-line btn-sm" href="${href}">${esc(t("see_load"))}</a>`}</div>
+        <div class="cta-row">
+          <a class="btn btn-wa btn-sm" data-wa="${esc(buyText(load))}" href="#">${esc(t("buy_wa"))}</a>
+          <a class="btn btn-line btn-sm" href="${href}#manifest">${esc(t("see_manifest"))}</a>
+        </div>
       </div>
     </article>`;
   }
@@ -566,48 +568,11 @@
   }
 
   function renderHome() {
-    // R2561: id prefix, not the (possibly scrubbed/"confidential") retailer
-    // text field, decides the e-commerce section -- see outputs/continuous-cto/
-    // SITE_RETAILER_INTERNAL_FIELD_FIX_2026-09-26.md.
-    const isEcom = (l) => /^AMZN-/.test(l.id);
-    const avail = DATA.loads.filter((l) => l.status === "available" && !isEcom(l));
-    const held = DATA.loads.filter((l) => l.status === "on_hold" && !isEcom(l));
-    const pending = DATA.loads.filter((l) => l.status === "pending" && !isEcom(l));
-    const sold = DATA.loads.filter((l) => l.status !== "available" && l.status !== "on_hold" && l.status !== "pending" && !isEcom(l));
     const g = document.getElementById("loads-grid");
-    // R-pending-sort: status is the primary sort key -- available, then on-hold, then pending, always below available.
-    if (g) {
-      const live = avail.concat(held, pending);
-      if (!live.length) { g.innerHTML = sourcingNext(); const tl = document.getElementById("loads-tools"); if (tl) tl.innerHTML = ""; }
-      else { renderTools(live, g); }
-    }
-    bindNotify();
-    { const sec = document.getElementById("loads"); if (sec) { const pl = sec.querySelector(".sec-head .pill-live"), sp = sec.querySelector(".sec-head p"); if (pl) pl.style.display = avail.length ? "" : "none"; if (sp && !avail.length) sp.textContent = lang === "es" ? "Tráileres a precio fijo: le mandamos los manifiestos de esta semana." : "Fixed-price truckloads: we send you this week's manifests."; } } // R3754: no green "Disponible" pill / fixed-price copy over an empty list
-    const s = document.getElementById("sold-grid");
-    if (s) s.innerHTML = sold.map(card).join(""); { const ss = document.getElementById("sold"); if (ss) ss.hidden = !sold.length; }
-    const az = document.getElementById("returns-grid");
-    if (az) { const ecLoads = DATA.loads.filter(isEcom); az.innerHTML = ecLoads.length ? ecLoads.map(card).join("") : ""; const azSec = document.getElementById("returns"); if (azSec) azSec.hidden = !ecLoads.length; }
-    const n = document.getElementById("fact-loads"); if (n) n.textContent = String(avail.length);
-    { /* honest numbers: lowest price / per-unit among AVAILABLE loads that have a price and unit count */
-      const pr = avail.filter((l) => l.price_pickup && l.units).sort((a, b) => a.price_pickup - b.price_pickup)[0];
-      const fp = document.getElementById("fact-from"), fu = document.getElementById("fact-unit"), hp = document.getElementById("hero-panel");
-      if (pr) {
-        const pu = pr.price_pickup / pr.units, puTxt = new Intl.NumberFormat(lang === "es" ? "es-MX" : "en-US", { style: "currency", currency: "USD" }).format(pu);
-        if (fp) fp.textContent = money(pr.price_pickup);
-        if (fu) fu.textContent = puTxt;
-        if (hp) hp.innerHTML = `<div class="hp-k">${esc(t("hp_k"))}</div><div class="hp-price">${esc(money(pr.price_pickup))} <small>${esc(t("hp_per"))}</small></div>
-          <div class="hp-meta"><div><b>${esc(num(pr.units))}</b><span>${esc(t("hp_units"))}</span></div><div><b>${esc(pr.pallets)}</b><span>${esc(t("hp_pallets"))}</span></div><div><b>${esc(puTxt)}</b><span>${esc(t("hp_unit"))}</span></div></div>
-          <a class="btn btn-red" href="load.html?id=${encodeURIComponent(pr.id)}">${esc(t("hp_cta"))}</a><p class="hp-note">${esc(t("hp_note"))}</p>`;
-      } else if (hp) hp.innerHTML = lang === "es" /* 12-08: no listed loads, show the standing offer instead of an empty panel */
-        ? `<div class="hp-k">Oferta permanente</div><div class="hp-price">USD 13,000 <small>+ flete, por tráiler</small></div><p class="hp-note" style="font-size:.95rem;color:var(--ink-2)">Tráiler completo de gran tienda de EE. UU., 21 a 27 tarimas. Le mandamos los manifiestos de esta semana; usted escoge.</p><a class="btn btn-red" href="#loads">Ver la oferta</a>`
-        : `<div class="hp-k">Standing offer</div><div class="hp-price">USD 13,000 <small>+ shipping, per truckload</small></div><p class="hp-note" style="font-size:.95rem;color:var(--ink-2)">Full truckload from a major US big-box retailer, 21 to 27 pallets. We send you this week's manifests; you pick.</p><a class="btn btn-red" href="#loads">See the offer</a>`;
-      { const fc = fp && fp.closest(".facts"); if (fc) fc.style.display = pr ? "" : "none"; } /* no dashes in the hero when nothing is available */
-    }
-    const hp = document.getElementById("hero-photo");
-    if (hp) {
-      const p = DATA.sample_trucks.gm.photos[0];
-      hp.innerHTML = `<img src="${esc(p.src)}" alt="${esc(L(p.alt))}" width="1600" height="1200" fetchpriority="high">`;
-    }
+    if (!g) return;
+    const live = DATA.loads.filter((l) => l.status === "available");
+    if (live.length) { renderTools(live, g); document.getElementById("loads-tools").hidden = live.length < 5; } /* filters only once there is something to filter */
+    else g.innerHTML = `<div class="empty">${lang === "es" ? "Escríbanos por WhatsApp para las cargas de esta semana." : "Message us on WhatsApp for this week's loads."}</div>`;
   }
 
   /* ---------- per-load SEO: canonical/OG/meta + Product JSON-LD (page is client-rendered, so this fills in what the static <head> can't know) ---------- */
@@ -719,63 +684,45 @@
     return h;
   }
   const itemsCache = {};
-  /* INTERIM GATE: data/manifests/<id>.json is a public TEASER only (top 10 + total_items). The full manifest is not on this static site;
-     the locked rows below are skeleton bars with no real data. A static site cannot truly gate: see outputs/portal-design/INTERIM_GATE_NOTES.md. */
+  const CAT_KEY = { clothing: "mix_clothing_l", shoes: "cat_shoes", gm: "mix_gm_l", hba: "mix_hba_l", food: "mix_food_l" };
+  /* rows: [description, qty, unit retail, category, upc] */
   function initItemList(load) {
     const host = document.getElementById("items-host");
     if (!host || !load.manifest_file) return;
-    const drawGated = (data) => {
-      const rows = data.items, n = data.total_items || rows.length, more = n > rows.length;
-      host.innerHTML = `<p class="hint" role="status">${esc(t("gate_t"))}${more ? " · " + esc(t("gate_note").replace("{n}", num(n))) : ""}</p>
-        <div class="table-wrap"><table class="itab"><thead><tr><th>${esc(t("i_item"))}</th><th class="num">${esc(t("i_qty"))}</th><th class="num c-unit">${esc(t("i_unit"))}</th><th class="num">${esc(t("i_ext"))}</th></tr></thead><tbody>${rows.map((x) => `<tr><td>${esc(x[0])}</td><td class="num">${num(x[1])}</td><td class="num c-unit">${esc(money2(x[2]))}</td><td class="num">${esc(money2(x[1] * x[2]))}</td></tr>`).join("")}</tbody></table></div>
-        ${more ? `<div class="mgate" data-gate><div class="mg-rows" aria-hidden="true">${"<i></i>".repeat(8)}</div>
-        <div class="mg-wall" role="region" aria-labelledby="mg-h"><h3 id="mg-h">${esc(t("gate_h").replace("{n}", num(n)))}</h3><p>${esc(t("gate_p"))}</p>
-        <form class="form" data-signup="manifest-gate" data-load="${esc(load.id)}" novalidate>
-          <div class="row"><label><span>${esc(t("su_name"))} *</span><input name="name" required autocomplete="name"></label><label><span>${esc(t("su_email"))} *</span><input name="email" type="email" required autocomplete="email" inputmode="email"></label></div>
-          <div class="row"><label><span>${esc(t("su_wa"))}</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label><label><span>${esc(t("su_type"))}</span><select name="buyer_type"><option value="pallet reseller">${esc(t("su_t_pallet"))}</option><option value="flea market">${esc(t("su_t_flea"))}</option><option value="online reseller">${esc(t("su_t_online"))}</option><option value="mexico-side buyer">${esc(t("su_t_mx"))}</option><option value="other">${esc(t("su_t_other"))}</option></select></label></div>
-          <input type="hidden" name="pref_lang" value="${lang}">
-          <label class="check"><input type="checkbox" name="consent_email" required><span>${esc(t("su_consent_email"))}</span></label>
-          <label class="check"><input type="checkbox" name="wa_optin"><span>${esc(t("su_consent_wa"))}</span></label>
-          <div class="signup-out" aria-live="polite"></div>
-          <button class="btn btn-red btn-block" type="submit">${esc(t("gate_submit"))}</button>
-        </form><div class="gate-out" aria-live="polite"></div></div></div>` : ""}`;
-      const gf = host.querySelector("form[data-signup]");
-      if (gf) { addHoney(gf); addTurnstile(gf); bindSignupForm(gf); }
-    };
     const PER = 50;
-    const state = { q: "", sort: "value", page: 0 };
-    const drawFull = (data) => {
-      const rows = data.items;
+    const SORTS = { unit: (a, b) => b[2] - a[2], low: (a, b) => a[2] - b[2], value: (a, b) => b[1] * b[2] - a[1] * a[2], qty: (a, b) => b[1] - a[1], az: (a, b) => a[0].localeCompare(b[0]) };
+    const state = { q: "", sort: "unit", cat: "", min: 0, page: 0 };
+    let rows = [];
+    const opt = (v, label, cur) => `<option value="${v}"${String(cur) === String(v) ? " selected" : ""}>${esc(label)}</option>`;
+    const results = () => {
       const needle = state.q.trim().toLowerCase();
-      let r = needle ? rows.filter((x) => x[0].toLowerCase().includes(needle)) : rows.slice();
-      if (state.sort === "unit") r.sort((a, b) => b[2] - a[2]);
-      else if (state.sort === "qty") r.sort((a, b) => b[1] - a[1]);
-      else if (state.sort === "az") r.sort((a, b) => a[0].localeCompare(b[0]));
+      const r = rows.filter((x) => (!needle || x[0].toLowerCase().includes(needle) || x[4].includes(needle)) && (!state.cat || x[3] === state.cat) && x[2] >= state.min).sort(SORTS[state.sort]);
       const pages = Math.max(1, Math.ceil(r.length / PER));
       state.page = Math.min(state.page, pages - 1);
-      const from = state.page * PER, slice = r.slice(from, from + PER);
-      const pcs = r.reduce((a, x) => a + x[1], 0);
-      const so = (v, k) => `<option value="${v}"${state.sort === v ? " selected" : ""}>${esc(t(k))}</option>`;
-      host.innerHTML = `<div class="itools"><label>${esc(t("items_search"))}<input type="search" data-q value="${esc(state.q)}" placeholder="${esc(t("items_search_ph"))}" autocomplete="off"></label>
-        <label>${esc(t("items_sort"))}<select data-s>${so("value", "isort_value")}${so("unit", "isort_unit")}${so("qty", "isort_qty")}${so("az", "isort_az")}</select></label></div>
-        <p class="hint" role="status">${num(r.length)} ${esc(t("items_sum"))} · ${num(pcs)} ${esc(t("pcs"))}</p>
-        ${slice.length ? `<div class="table-wrap"><table class="itab"><thead><tr><th>${esc(t("i_item"))}</th><th class="num">${esc(t("i_qty"))}</th><th class="num c-unit">${esc(t("i_unit"))}</th><th class="num">${esc(t("i_ext"))}</th></tr></thead><tbody>${slice.map((x) => `<tr><td>${esc(x[0])}</td><td class="num">${num(x[1])}</td><td class="num c-unit">${esc(money2(x[2]))}</td><td class="num">${esc(money2(x[1] * x[2]))}</td></tr>`).join("")}</tbody></table></div>
+      const slice = r.slice(state.page * PER, (state.page + 1) * PER);
+      host.querySelector("[data-res]").innerHTML = `<p class="hint" role="status">${num(r.length)} ${esc(t("items_sum"))} · ${num(r.reduce((n, x) => n + x[1], 0))} ${esc(t("pcs"))}</p>
+        ${slice.length ? `<div class="table-wrap"><table class="itab"><thead><tr><th>${esc(t("i_item"))}</th><th class="num">${esc(t("i_qty"))}</th><th class="num">${esc(t("i_unit"))}</th><th class="num c-unit">${esc(t("i_ext"))}</th></tr></thead><tbody>${slice.map((x) => `<tr><td>${esc(x[0])}<small>${esc(t(CAT_KEY[x[3]]))}${x[4] ? " · UPC " + esc(x[4]) : ""}</small></td><td class="num">${num(x[1])}</td><td class="num">${esc(money2(x[2]))}</td><td class="num c-unit">${esc(money2(x[1] * x[2]))}</td></tr>`).join("")}</tbody></table></div>
         <div class="pager"><button type="button" class="btn btn-line btn-sm" data-pg="-1"${state.page === 0 ? " disabled" : ""}>← ${esc(t("i_prev"))}</button><span>${esc(t("i_page"))} ${num(state.page + 1)} ${esc(t("i_of"))} ${num(pages)}</span><button type="button" class="btn btn-line btn-sm" data-pg="1"${state.page >= pages - 1 ? " disabled" : ""}>${esc(t("i_next"))} →</button></div>` : `<p class="empty">${esc(t("i_empty"))}</p>`}`;
-      const q = host.querySelector("[data-q]");
-      q.addEventListener("input", () => { state.q = q.value; state.page = 0; const pos = q.selectionStart; drawFull(data); const q2 = host.querySelector("[data-q]"); q2.focus(); q2.setSelectionRange(pos, pos); });
-      host.querySelector("[data-s]").addEventListener("change", (e) => { state.sort = e.target.value; state.page = 0; drawFull(data); });
-      host.querySelectorAll("[data-pg]").forEach((b) => b.addEventListener("click", () => { state.page += Number(b.dataset.pg); drawFull(data); const tb = host.querySelector(".itools"); if (tb) tb.scrollIntoView({ block: "nearest" }); }));
+      host.querySelectorAll("[data-pg]").forEach((btn) => btn.addEventListener("click", () => { state.page += Number(btn.dataset.pg); results(); host.scrollIntoView({ block: "start" }); }));
     };
-    /* v2 + gated = teaser + signup wall (older loads); v1 = full public item list with search/sort/paging (loads listed 2026-11-12, Juan: full manifests available) */
-    const draw = (data) => (data.gated ? drawGated(data) : drawFull(data));
-    const p = itemsCache[load.manifest_file] || (itemsCache[load.manifest_file] = fetch(load.manifest_file).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
-    p.then(draw).catch(() => { delete itemsCache[load.manifest_file]; host.innerHTML = `<div class="notice">${esc(t("items_error"))}</div>`; });
+    const draw = (data) => {
+      rows = data.items;
+      host.innerHTML = `<div class="itools"><label class="grow">${esc(t("items_search"))}<input type="search" data-k="q" placeholder="${esc(t("items_search_ph"))}" autocomplete="off"></label>
+        <label>${esc(t("f_cat"))}<select data-k="cat">${opt("", t("f_all"), state.cat)}${Object.keys(CAT_KEY).filter((c) => rows.some((x) => x[3] === c)).map((c) => opt(c, t(CAT_KEY[c]), state.cat)).join("")}</select></label>
+        <label>${esc(t("f_min"))}<select data-k="min">${opt(0, t("f_all"), 0)}${[10, 25, 50, 100].map((v) => opt(v, "$" + v + "+", state.min)).join("")}</select></label>
+        <label>${esc(t("items_sort"))}<select data-k="sort">${[["unit", "isort_unit"], ["low", "isort_low"], ["value", "isort_value"], ["qty", "isort_qty"], ["az", "isort_az"]].map((o) => opt(o[0], t(o[1]), state.sort)).join("")}</select></label></div><div data-res></div>`;
+      host.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => { state[el.dataset.k] = el.dataset.k === "min" ? Number(el.value) : el.value; state.page = 0; results(); }));
+      results();
+    };
+    const p2 = itemsCache[load.manifest_file] || (itemsCache[load.manifest_file] = fetch(load.manifest_file).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+    p2.then(draw).catch(() => { delete itemsCache[load.manifest_file]; host.innerHTML = `<div class="notice">${esc(t("items_error"))}</div>`; });
   }
   function renderDetail() {
     const id = new URLSearchParams(location.search).get("id");
-    const load = DATA.loads.find((l) => l.id === id) || DATA.loads[0];
     const root = document.getElementById("detail");
     if (!root) return;
+    const load = DATA.loads.find((l) => l.id === id);
+    if (!load) { root.innerHTML = `<div class="main"><div class="notice">${esc(t("sold_banner"))} <a href="index.html#loads">${esc(t("nav_loads"))} →</a></div></div>`; return; }
     document.title = `${L(load.title)} · ${load.id} · Liquidation Pros`;
     setLoadSeo(load);
     const perUnit = load.units && load.price_pickup ? load.price_pickup / load.units : null;
@@ -832,13 +779,12 @@
         </div>
         ${!isAvail ? `<div class="notice" style="margin-bottom:1rem">${esc(load.status === "on_hold" ? t("hold_banner") : load.status === "pending" ? t("pending_banner") : t("sold_banner"))} <a href="index.html#waitlist">${esc(t("nav_waitlist"))} →</a></div>` : ""}
         ${statsFirst ? kvHtml : ""}
+        ${isAvail ? `<div class="top-buy"><a class="btn btn-wa" data-wa="${esc(buyText(load))}" href="#">${esc(t("buy_wa"))}</a><a class="btn btn-line" href="#manifest">${esc(t("see_manifest"))}</a></div>` : ""}
         ${photos}
         ${video}
         ${statsFirst ? "" : kvHtml}
+        <section class="block" id="manifest"><h2>${esc(t("manifest_h"))}</h2>${manifest}</section>
         <section class="block"><h2>${esc(t("condition_h"))}</h2><div class="cond"><p><b>${esc(t(condKey))}.</b> ${esc(t(condKey + "_p"))}</p></div></section>
-        <section class="block"><h2>${esc(t("manifest_h"))}</h2>${manifest}</section>
-        <section class="block"><h2>${esc(t("location"))}</h2><div class="cond"><p><b>${esc(t("pickup_h"))} ${esc(pk(load))}.</b> ${esc(t("pickup_p"))}</p><p style="margin-top:.5rem"><b>${esc(t("delivered_h"))}.</b> ${esc(t("delivered_p"))}</p></div></section>
-        <section class="block"><h2>${esc(t("border_h"))}</h2><div class="notice"><p>${isBorderPickup(load) ? esc(t("border_p")) : `${esc(t("border_line_h"))} ${esc(pk(load))}. <a href="preguntas.html#faq-border">${esc(t("border_faq_link"))}</a>`}</p></div></section>
         <section class="block" id="quote"><h2>${esc(t("quote_h"))}</h2><div id="quote-widget"></div></section>
       </div>
       <aside class="side">
@@ -860,10 +806,11 @@
       </aside>`;
     renderQuote(document.getElementById("quote-widget"), load);
     initItemList(load);
+    if (location.hash === "#manifest") document.getElementById("manifest").scrollIntoView();
     const sticky = document.getElementById("sticky");
     if (sticky) {
       sticky.hidden = !isAvail;
-      sticky.innerHTML = `<div class="price">${priceTxt(load)}<small>${esc(t("price_pickup_short"))}</small></div><button class="btn btn-red" data-open="reserve">${esc(t("reserve"))}</button><a class="btn btn-wa" data-wa="${esc((lang === "es" ? "Hola, me interesa la carga " : "Hi, I'm interested in load ") + load.id)}" href="#" aria-label="WhatsApp">WA</a>`;
+      sticky.innerHTML = `<div class="price">${priceTxt(load)}<small>${esc(t("price_pickup_short"))}</small></div><a class="btn btn-wa" data-wa="${esc(buyText(load))}" href="#">${esc(t("buy_wa"))}</a>`;
     }
     root.querySelectorAll("[data-ph]").forEach((b) => b.addEventListener("click", () => {
       document.getElementById("ph" + b.dataset.ph).scrollIntoView({ behavior: "smooth", block: "nearest", inline: "start" });

@@ -1,17 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- ponytail: hand-listed, matches data/loads.json as of 2026-09-07. Regenerate (add/remove <url> for load.html?id=...) whenever loads.json changes. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.lpros.biz/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.lpros.biz/cotizar.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.lpros.biz/oferta.html</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.lpros.biz/preguntas.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.lpros.biz/guia.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.lpros.biz/contacto.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.lpros.biz/privacidad.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://www.lpros.biz/terminos.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://www.lpros.biz/load.html?id=LP-2923</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.lpros.biz/load.html?id=LP-DBZ5</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.lpros.biz/load.html?id=LP-VCKS</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.lpros.biz/load.html?id=LP-3P33</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.lpros.biz/load.html?id=LP-32JJ</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.lpros.biz/</loc></url>
+  <url><loc>https://www.lpros.biz/preguntas.html</loc></url>
+  <url><loc>https://www.lpros.biz/guia.html</loc></url>
+  <url><loc>https://www.lpros.biz/cotizar.html</loc></url>
+  <url><loc>https://www.lpros.biz/contacto.html</loc></url>
+  <url><loc>https://www.lpros.biz/load.html?id=LP-WX9J</loc></url>
+  <url><loc>https://www.lpros.biz/load.html?id=LP-3EZX</loc></url>
+  <url><loc>https://www.lpros.biz/load.html?id=LP-QZY6</loc></url>
 </urlset>
