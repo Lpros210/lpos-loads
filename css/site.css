@@ -314,7 +314,7 @@ dialog .dlg-body { padding: 1.1rem; max-height: 75vh; overflow: auto; }
 @media (max-width: 559px) { .form .row { grid-template-columns: minmax(0, 1fr); } }
 input, select, textarea { min-width: 0; max-width: 100%; }
 
-/* ---- Marketplace listing (B-Stock-style lot cards, toolbar, manifest viewer) ---- */
+/* ---- Marketplace listing (lot cards, toolbar, manifest viewer) ---- */
 .loads-tools { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: end; margin: 0 0 1rem; padding: .8rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .loads-tools:empty { display: none; }
 .loads-tools label { display: grid; gap: .2rem; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
@@ -397,3 +397,15 @@ input, select, textarea { min-width: 0; max-width: 100%; }
 @media (max-width: 559px) { .itab th, .itab td { padding: .5rem .3rem; } .itab td:first-child { overflow-wrap: anywhere; } }
 .loads-tools[hidden] { display: none; }
 @media (max-width: 420px) { .hdr .brand { font-size: .85rem; gap: .4rem; } .hdr-actions { gap: .35rem; } .lang button { padding: .35rem .55rem; } .hdr .btn-sm { padding: .4rem .6rem; } }
+
+/* 12/18 catalog: available-now vs sample loads */
+.sample-honest { margin: 0 0 1rem; padding: .7rem .9rem; border-left: 4px solid var(--warn); background: #fff3df; font-weight: 650; border-radius: 0 8px 8px 0; }
+.sample-notice { border-left-color: var(--warn); background: #fff3df; }
+.sample-line { margin: .5rem 0 0; font-size: .85rem; font-weight: 650; color: var(--warn); }
+.card.is-sample .st-price dd { font-size: 1.1rem; color: var(--ink-2); }
+.pickup { font-size: .85rem; color: var(--ink-2); margin-top: .35rem; }
+.manlink { display: inline-block; margin-top: .5rem; min-height: 44px; line-height: 44px; font-weight: 650; font-size: .9rem; }
+.cats-h { margin: 2rem 0 .2rem; }
+.cats-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.cats-row .btn { min-height: 44px; }
+.pill-warn.sample-pill { white-space: normal; }

@@ -22,7 +22,7 @@
 - Full truckloads of big-box retail general-merchandise returns/overstock, fixed price, sold
   with a real manifest (categories, unit counts, retail value) shown before purchase.
 - We do not warehouse inventory — available loads rotate as new trucks arrive.
-- As of 2026-12-15: full truckloads of general merchandise (customer returns and shelf pulls), USD 13,000 plus shipping per truck, shipping from the San Antonio, TX area. Each listed load has a full searchable manifest on the site.
+- As of 2026-12-15: full truckloads of general merchandise (customer returns and shelf pulls), price per truck shown on each listing (volume pricing, ask us), shipping from the San Antonio, TX area. Each listed load has a full searchable manifest on the site.
 - We do not disclose which retailer or supplier a load came from; buyers are shown condition,
   category breakdown, and manifest data instead.
 
