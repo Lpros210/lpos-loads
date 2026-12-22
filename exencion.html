@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tax exempt? Resale certificate · Liquidation Pros</title>
+<meta name="description" content="Buying to resell? Send us your resale certificate in two minutes. We email you a form to sign.">
+<meta name="theme-color" content="#111111">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<script>try{if(!localStorage.getItem("lpos.lang"))localStorage.setItem("lpos.lang",/^es/i.test(navigator.language||"")?"es":"en");}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido / Skip to content</a>
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 512 512" width="30" height="30"><rect width="512" height="512" rx="96" fill="#D7202B"/><rect x="128" y="147.2" width="256" height="44.8" rx="6.4" fill="#fff"/><rect x="128" y="217.6" width="256" height="44.8" rx="6.4" fill="#fff"/><rect x="128" y="288" width="256" height="44.8" rx="6.4" fill="#fff"/><rect x="128" y="352" width="51.2" height="38.4" rx="6.4" fill="#fff"/><rect x="230.4" y="352" width="51.2" height="38.4" rx="6.4" fill="#fff"/><rect x="332.8" y="352" width="51.2" height="38.4" rx="6.4" fill="#fff"/></svg></span><span>Liquidation Pros<small data-i18n="tagline"></small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html#loads" data-i18n="nav_loads">Cargas</a>
+      <a href="index.html#how" data-i18n="nav_how">Cómo funciona</a>
+      <a href="cotizar.html" data-i18n="nav_quote">Cotizar envío</a>
+      <a href="preguntas.html" data-i18n="nav_faq">Preguntas</a>
+      <a href="contacto.html" data-i18n="ftr_contact">Contacto</a>
+    </nav>
+    <div class="hdr-actions">
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="en" aria-pressed="true">EN</button></div>
+      <a class="btn btn-wa btn-sm" data-wa href="#">WhatsApp</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="sec">
+    <div class="wrap two">
+      <div>
+        <h1 data-x="h1"></h1>
+        <p style="color:var(--ink-2)" data-x="lead"></p>
+        <ol class="contact-list" style="padding-left:1.2rem;list-style:decimal">
+          <li data-x="s1"></li><li data-x="s2"></li><li data-x="s3"></li>
+        </ol>
+        <p data-x="need" style="color:var(--muted);font-size:.9rem"></p>
+      </div>
+      <form class="form" id="f-cert" novalidate>
+        <h3 data-x="fh"></h3>
+        <label><span><span data-x="name"></span> *</span><input name="name" required autocomplete="name"></label>
+        <label><span><span data-x="email"></span> *</span><input name="email" type="email" required autocomplete="email" inputmode="email"></label>
+        <label><span data-x="state"></span> *
+          <select name="state" required>
+            <option value="TX">Texas</option>
+            <option value="CA">California</option>
+            <option value="OTHER" data-x="other"></option>
+          </select>
+        </label>
+        <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0;border:0">
+        <div id="cert-out" role="status" aria-live="polite"></div>
+        <button class="btn btn-dark" type="submit" data-x="send"></button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div><b style="color:#fff">Liquidation Pros LLC</b></div>
+    <div><div class="ftr-links"><a href="privacidad.html" data-i18n="ftr_privacy">Aviso de privacidad</a><a href="terminos.html" data-i18n="ftr_terms">Términos de venta</a><a href="contacto.html" data-i18n="ftr_contact">Contacto</a></div></div>
+  </div>
+</footer>
+<script src="js/app.js" defer></script>
+<script defer>
+/* Resale-certificate request. Fill CFG when the chosen path is live (see RESALE_CERT_AUTOMATION_PLAN.md in the internal outputs folder).
+   ENDPOINT = Zoho Flow webhook URL (option C); LINKS = Zoho Sign public template links (option A). Values starting "__" are placeholders. */
+(function () {
+  var CFG = {
+    ENDPOINT: "__FLOW_WEBHOOK_URL__",
+    LINKS: { TX: "https://sign.zoho.com/zsfl/uOrJpknkCALkTwendiNY?i=8383", CA: "https://sign.zoho.com/zsfl/ksbAIBLKDJq2w6lroFMS?i=9349", OTHER: "https://sign.zoho.com/zsfl/TjyfT3kEMUqd7DIok8c1?i=9382" }
+  };
+  var live = function (u) { return u && u.indexOf("__") !== 0; };
+  var X = {
+    en: { h1: "Tax exempt? Submit your resale certificate", lead: "Buying to resell? Send us your certificate once and we keep it on file for every purchase.",
+      s1: "Tell us your name, email and state.", s2: "We email you the right form. Sign it on your phone or computer.", s3: "Attach a copy of your seller's permit (or RFC for Mexico). Done.",
+      need: "Have ready: business name and address, permit or RFC number.", fh: "Get your form", name: "Name or business", email: "Email", state: "State", other: "Other state / Mexico",
+      send: "Send me the form", err: "Please enter your name and a valid email.", ok: "Opening your form...", sent: "Done. Check your email in a few minutes for the form to sign.",
+      wa: "Open WhatsApp to send your request", wam: "Hi, I need the resale certificate form. Name: %n, email: %e, state: %s" },
+    es: { h1: "¿Exento de impuesto? Envíe su certificado de reventa", lead: "¿Compra para revender? Envíenos su certificado una vez y lo guardamos para todas sus compras.",
+      s1: "Díganos su nombre, correo y estado.", s2: "Le enviamos el formulario correcto. Fírmelo desde su teléfono o computadora.", s3: "Adjunte copia de su permiso de vendedor (o RFC si es de México). Listo.",
+      need: "Tenga a la mano: nombre y dirección del negocio, número de permiso o RFC.", fh: "Reciba su formulario", name: "Nombre o negocio", email: "Correo", state: "Estado", other: "Otro estado / México",
+      send: "Enviarme el formulario", err: "Escriba su nombre y un correo válido.", ok: "Abriendo su formulario...", sent: "Listo. Revise su correo en unos minutos para firmar el formulario.",
+      wa: "Abrir WhatsApp para enviar su solicitud", wam: "Hola, necesito el formulario de certificado de reventa. Nombre: %n, correo: %e, estado: %s" }
+  };
+  var lang = function () { try { return localStorage.getItem("lpos.lang") === "es" ? "es" : "en"; } catch (e) { return "en"; } };
+  function paint() {
+    var l = lang(), d = X[l];
+    document.querySelectorAll("[data-x]").forEach(function (el) { el.textContent = d[el.dataset.x]; });
+    document.documentElement.lang = l;
+    document.title = d.h1 + " · Liquidation Pros";
+  }
+  paint();
+  document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { setTimeout(paint, 0); }); });
+  var f = document.getElementById("f-cert"), out = document.getElementById("cert-out");
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var d = X[lang()], v = Object.fromEntries(new FormData(f));
+    out.textContent = "";
+    if (v.website) return; // honeypot
+    if (!v.name.trim() || !/^\S+@\S+\.\S+$/.test(v.email.trim())) { out.textContent = d.err; f.name.focus(); return; }
+    var p = { name: v.name.trim(), email: v.email.trim(), state: v.state, lang: lang(), ts: new Date().toISOString() };
+    if (window.LPOS_sendLead) window.LPOS_sendLead("lpos.exencion", { name: p.name, email: p.email, lang: p.lang, notes: "RESALE CERT FORM REQUEST. state: " + p.state });
+    if (live(CFG.ENDPOINT)) {
+      fetch(CFG.ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(p) })
+        .then(function () { out.textContent = d.sent; f.reset(); }, function () { fallback(p, d); });
+    } else if (live(CFG.LINKS[p.state])) {
+      out.textContent = d.ok; location.href = CFG.LINKS[p.state];
+    } else fallback(p, d);
+  });
+  function fallback(p, d) { // works before any link exists
+    var a = document.createElement("a"), t = d.wam.replace("%n", p.name).replace("%e", p.email).replace("%s", p.state);
+    a.className = "btn btn-wa"; a.target = "_blank"; a.rel = "noopener"; a.textContent = d.wa;
+    a.href = "https://wa.me/13239613868?text=" + encodeURIComponent(t);
+    out.textContent = ""; out.appendChild(a);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up · tax exempt · Liquidation Pros</title>
+<meta name="description" content="Set up your buyer account: sign terms and upload your resale certificate.">
+<meta name="theme-color" content="#111111">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<script>try{if(!localStorage.getItem("lpos.lang"))localStorage.setItem("lpos.lang",/^es/i.test(navigator.language||"")?"es":"en");}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido / Skip to content</a>
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 512 512" width="30" height="30"><rect width="512" height="512" rx="96" fill="#D7202B"/><rect x="128" y="147.2" width="256" height="44.8" rx="6.4" fill="#fff"/><rect x="128" y="217.6" width="256" height="44.8" rx="6.4" fill="#fff"/><rect x="128" y="288" width="256" height="44.8" rx="6.4" fill="#fff"/><rect x="128" y="352" width="51.2" height="38.4" rx="6.4" fill="#fff"/><rect x="230.4" y="352" width="51.2" height="38.4" rx="6.4" fill="#fff"/><rect x="332.8" y="352" width="51.2" height="38.4" rx="6.4" fill="#fff"/></svg></span><span>Liquidation Pros<small data-i18n="tagline"></small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html#loads" data-i18n="nav_loads">Cargas</a>
+      <a href="index.html#how" data-i18n="nav_how">Cómo funciona</a>
+      <a href="cotizar.html" data-i18n="nav_quote">Cotizar envío</a>
+      <a href="preguntas.html" data-i18n="nav_faq">Preguntas</a>
+      <a href="contacto.html" data-i18n="ftr_contact">Contacto</a>
+    </nav>
+    <div class="hdr-actions">
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="en" aria-pressed="true">EN</button></div>
+      <a class="btn btn-wa btn-sm" data-wa href="#">WhatsApp</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="sec">
+    <div class="wrap two">
+      <div>
+        <h1 data-x="h1"></h1>
+        <p style="color:var(--ink-2)" data-x="lead"></p>
+        <ol class="contact-list" style="padding-left:1.2rem;list-style:decimal">
+          <li data-x="s1"></li><li data-x="s2"></li><li data-x="s3"></li>
+        </ol>
+        <p style="color:var(--muted);font-size:.9rem" data-x="need"></p>
+        <p style="font-size:.9rem"><a href="exencion.html" data-x="exlink"></a></p>
+      </div>
+      <form class="form" id="f-onb" novalidate>
+        <h3 data-x="fh"></h3>
+        <label><span><span data-x="biz"></span> *</span><input name="biz" required autocomplete="organization"></label>
+        <label><span><span data-x="name"></span> *</span><input name="name" required autocomplete="name"></label>
+        <label><span><span data-x="email"></span> *</span><input name="email" type="email" required autocomplete="email" inputmode="email"></label>
+        <label><span data-x="phone"></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        <label><span><span data-x="state"></span> *</span><select name="state" required><option value="TX">Texas</option><option value="CA">California</option><option value="OTHER" data-x="other"></option></select></label>
+        <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0;border:0">
+        <div id="onb-out" role="status" aria-live="polite"></div>
+        <button class="btn btn-red btn-block" type="submit" data-x="go"></button>
+        <h3 style="margin-top:1.2rem" data-x="ch"></h3>
+        <label><span data-x="cl"></span><input id="cert" name="cert" type="file" accept=".pdf,image/*"></label>
+        <button class="btn btn-dark" type="button" id="up" data-x="up"></button>
+        <p class="hint" data-x="priv"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div><b style="color:#fff">Liquidation Pros LLC</b></div>
+    <div><div class="ftr-links"><a href="privacidad.html" data-i18n="ftr_privacy">Aviso de privacidad</a><a href="terminos.html" data-i18n="ftr_terms">Términos de venta</a><a href="contacto.html" data-i18n="ftr_contact">Contacto</a></div></div>
+  </div>
+</footer>
+<script src="js/app.js" defer></script>
+<script defer>
+/* Buyer signup / tax-exempt. Lead goes to Zoho CRM via the same Web-to-Lead as the home form (window.LPOS_sendLead, js/app.js);
+   the WhatsApp message is the always-works fallback. Values starting "__" are placeholders (no server endpoint / terms link yet). */
+(function () {
+  var CFG = { ENDPOINT: "__FLOW_WEBHOOK_URL__", TERMS_LINK: "__SIGN_TERMS_LINK__",
+    CERT_LINKS: { TX: "https://sign.zoho.com/zsfl/uOrJpknkCALkTwendiNY?i=8383", CA: "https://sign.zoho.com/zsfl/ksbAIBLKDJq2w6lroFMS?i=9349", OTHER: "https://sign.zoho.com/zsfl/TjyfT3kEMUqd7DIok8c1?i=9382" } };
+  var X = {
+    en: { h1: "Sign up and get tax exempt", lead: "Register once with your business info and resale certificate. We keep it on file for every purchase.",
+      s1: "Tell us who you are (business, contact, state).", s2: "Send us your resale certificate or seller's permit (RFC for Mexico).", s3: "We confirm your tax-exempt status and you are ready to buy.",
+      need: "Have ready: business name and address, permit or RFC number.", exlink: "Need the certificate form to sign? Get it here", fh: "Your info", biz: "Business name", name: "Contact name", email: "Email", phone: "WhatsApp or phone", state: "State", other: "Other state / Mexico",
+      go: "Sign me up", ch: "Resale certificate", cl: "Seller's permit / resale certificate (PDF or photo)", up: "Send certificate",
+      priv: "We use this only to set up your buyer account and tax-exempt status.", errf: "Please fill business, name and a valid email.", nof: "Choose a file first.", big: "File too large (10 MB max).", okc: "Received. Thank you.",
+      wa1: "Open WhatsApp to finish signup", wa2: "Open WhatsApp and attach your certificate", saved: "Saved. Tap the button to finish on WhatsApp.",
+      m1: "Hi, new buyer signup (tax exempt). Business: %b, name: %n, email: %e, phone: %p, state: %s", m2: "Hi, here is my resale certificate. Business: %b, email: %e" },
+    es: { h1: "Regístrese y quede exento de impuesto", lead: "Regístrese una vez con los datos de su negocio y su certificado de reventa. Lo guardamos para todas sus compras.",
+      s1: "Díganos quién es (negocio, contacto, estado).", s2: "Envíenos su certificado de reventa o permiso de vendedor (RFC si es de México).", s3: "Confirmamos su exención de impuesto y listo para comprar.",
+      need: "Tenga a la mano: nombre y dirección del negocio, número de permiso o RFC.", exlink: "¿Necesita el formulario del certificado para firmar? Pídalo aquí", fh: "Sus datos", biz: "Nombre del negocio", name: "Nombre de contacto", email: "Correo", phone: "WhatsApp o teléfono", state: "Estado", other: "Otro estado / México",
+      go: "Registrarme", ch: "Certificado de reventa", cl: "Permiso de vendedor / certificado de reventa (PDF o foto)", up: "Enviar certificado",
+      priv: "Usamos esto solo para abrir su cuenta de comprador y su exención de impuesto.", errf: "Escriba negocio, nombre y un correo válido.", nof: "Elija un archivo primero.", big: "Archivo muy grande (máx. 10 MB).", okc: "Recibido. Gracias.",
+      wa1: "Abrir WhatsApp para terminar el registro", wa2: "Abrir WhatsApp y adjuntar su certificado", saved: "Guardado. Toque el botón para terminar por WhatsApp.",
+      m1: "Hola, registro de comprador nuevo (exento de impuesto). Negocio: %b, nombre: %n, correo: %e, teléfono: %p, estado: %s", m2: "Hola, le envío mi certificado de reventa. Negocio: %b, correo: %e" }
+  };
+  var lang = function () { try { return localStorage.getItem("lpos.lang") === "es" ? "es" : "en"; } catch (e) { return "en"; } };
+  function paint() {
+    var d = X[lang()];
+    document.querySelectorAll("[data-x]").forEach(function (el) { el.textContent = d[el.dataset.x]; });
+    document.documentElement.lang = lang(); document.title = d.h1 + " · Liquidation Pros";
+  }
+  paint();
+  document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { setTimeout(paint, 0); }); });
+  var live = function (u) { return u && u.indexOf("__") !== 0; };
+  var f = document.getElementById("f-onb"), out = document.getElementById("onb-out");
+  function vals() { return Object.fromEntries(new FormData(f)); }
+  function fill(m, v) { return m.replace("%b", v.biz || "").replace("%n", v.name || "").replace("%e", v.email || "").replace("%p", v.phone || "").replace("%s", v.state || ""); }
+  function wa(v, label, msg) {
+    var d = X[lang()], a = document.createElement("a"); a.className = "btn btn-wa"; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = d[label]; a.href = "https://wa.me/13239613868?text=" + encodeURIComponent(fill(d[msg], v));
+    out.textContent = d.saved; out.appendChild(document.createElement("br")); out.appendChild(a);
+  }
+  f.addEventListener("submit", function (e) {
+    e.preventDefault(); var v = vals(), d = X[lang()]; out.textContent = ""; if (v.website) return;
+    if (!v.biz.trim() || !v.name.trim() || !/^\S+@\S+\.\S+$/.test(v.email.trim())) { out.textContent = d.errf; return; }
+    var p = { biz: v.biz.trim(), name: v.name.trim(), email: v.email.trim(), phone: v.phone, state: v.state, lang: lang(), ts: new Date().toISOString() };
+    if (window.LPOS_sendLead) window.LPOS_sendLead("lpos.onboarding", { name: p.name, company: p.biz, email: p.email, phone: p.phone, lang: p.lang, notes: "TAX-EXEMPT SIGNUP. state: " + p.state });
+    if (live(CFG.ENDPOINT)) fetch(CFG.ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(p) }).catch(function () {});
+    if (live(CFG.TERMS_LINK)) location.href = CFG.TERMS_LINK; else wa(p, "wa1", "m1");
+  });
+  document.getElementById("up").addEventListener("click", function () {
+    var v = vals(), d = X[lang()], file = f.cert.files[0]; out.textContent = "";
+    if (!file) { out.textContent = d.nof; return; }
+    if (file.size > 10e6) { out.textContent = d.big; return; }
+    if (!live(CFG.ENDPOINT)) { wa(v, "wa2", "m2"); return; } // no upload server yet: certificate goes by WhatsApp
+    var fd = new FormData(); fd.append("file", file); fd.append("email", v.email); fd.append("biz", v.biz); fd.append("kind", "resale_cert");
+    fetch(CFG.ENDPOINT, { method: "POST", mode: "no-cors", body: fd }).then(function () { out.textContent = d.okc; }, function () { wa(v, "wa2", "m2"); });
+  });
+})();
+</script>
+</body>
+</html>

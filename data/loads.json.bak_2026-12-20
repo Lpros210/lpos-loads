@@ -1,0 +1,872 @@
+{
+ "_meta": {
+  "generated": "2026-12-18",
+  "public": true
+ },
+ "contact": {
+  "company": "Liquidation Pros LLC",
+  "phone_display": "+1 (956) 996-6545",
+  "email": "juan@lpros.biz",
+  "leads_email": "leads@lpros.biz",
+  "address": "709 W Joe Pate Blvd, Hidalgo, TX 78557",
+  "hours": {
+   "es": "Lun–Sáb 8am–6pm (hora de Texas)",
+   "en": "Mon–Sat 8am–6pm (Texas time)"
+  }
+ },
+ "sample_trucks": {
+  "gm": {
+   "label": {
+    "es": "Fotos y videos de muestra",
+    "en": "Sample photos and videos"
+   },
+   "note": {
+    "es": "Muestras reales de tráileres y tarimas que hemos recibido. No son fotos de esta carga: el contenido exacto está en el manifiesto.",
+    "en": "Real samples of trucks and pallets we have received. Not photos of this load: the exact contents are in the manifest."
+   },
+   "videos": [
+    {
+     "src": "assets/video/sample-gm-01.mp4",
+     "alt": {
+      "es": "Video de muestra: recibo de tarima de devoluciones y retiros de anaquel de un minorista grande de EE. UU. en el almacén.",
+      "en": "Sample video: receiving a customer-returns and shelf-pull pallet at the warehouse."
+     }
+    },
+    {
+     "src": "assets/video/sample-gm-02.mp4",
+     "alt": {
+      "es": "Video de muestra: descarga de cajas de devoluciones y retiros de anaquel de un minorista grande de EE. UU.",
+      "en": "Sample video: unloading customer-returns and shelf-pull cartons."
+     }
+    },
+    {
+     "src": "assets/video/sample-gm-03.mp4",
+     "alt": {
+      "es": "Video de muestra: inspección de tarimas de devoluciones y retiros de anaquel de un minorista grande de EE. UU. recibidas.",
+      "en": "Sample video: inspecting received customer-returns and shelf-pull pallets."
+     }
+    },
+    {
+     "src": "assets/video/sample-gm-04.mp4",
+     "alt": {
+      "es": "Video de muestra: tarimas de devoluciones y retiros de anaquel de un minorista grande de EE. UU. apiladas en el almacén.",
+      "en": "Sample video: customer-returns and shelf-pull pallets stacked at the warehouse."
+     }
+    }
+   ],
+   "photos": [
+    {
+     "src": "assets/photos/sample/gm-02.jpg",
+     "alt": {
+      "es": "Muestra: tarima envuelta con cajas de almacenaje.",
+      "en": "Sample: wrapped pallet of storage cartons."
+     }
+    },
+    {
+     "src": "assets/photos/sample/gm-01.jpg",
+     "alt": {
+      "es": "Muestra: caja abierta con producto de cuidado personal.",
+      "en": "Sample: open carton of personal-care products."
+     }
+    },
+    {
+     "src": "assets/photos/sample/gm-04.jpg",
+     "alt": {
+      "es": "Muestra: tarimas en el tráiler, cajas mixtas.",
+      "en": "Sample: pallets in the trailer, mixed cartons."
+     }
+    },
+    {
+     "src": "assets/photos/sample/truck-01.jpg",
+     "alt": {
+      "es": "Muestra: tráiler abierto lleno de tarimas mixtas.",
+      "en": "Sample: open trailer full of mixed pallets."
+     }
+    },
+    {
+     "src": "assets/photos/sample/truck-02.jpg",
+     "alt": {
+      "es": "Muestra: vista al fondo de un tráiler cargado.",
+      "en": "Sample: view to the back of a loaded trailer."
+     }
+    },
+    {
+     "src": "assets/photos/sample/gm-05.jpg",
+     "alt": {
+      "es": "Muestra: tarima con cajas y tubos de espuma.",
+      "en": "Sample: pallet with cartons and foam pool noodles."
+     }
+    },
+    {
+     "src": "assets/photos/sample/gm-03.jpg",
+     "alt": {
+      "es": "Muestra: tarima envuelta de cajas de almacenaje.",
+      "en": "Sample: wrapped pallet of storage cartons."
+     }
+    },
+    {
+     "src": "assets/photos/sample/truck-03.jpg",
+     "alt": {
+      "es": "Muestra: tarimas en la puerta del tráiler.",
+      "en": "Sample: pallets at the trailer door."
+     }
+    },
+    {
+     "src": "assets/photos/sample/gm-06.jpg",
+     "alt": {
+      "es": "Muestra: cajas de almacenaje apiladas.",
+      "en": "Sample: stacked storage cartons."
+     }
+    },
+    {
+     "src": "assets/photos/sample/truck-04.jpg",
+     "alt": {
+      "es": "Muestra: tráiler recién abierto en recibo.",
+      "en": "Sample: trailer just opened at receiving."
+     }
+    }
+   ]
+  },
+  "salvage": {
+   "label": {
+    "es": "Camión de muestra",
+    "en": "Sample truck"
+   },
+   "note": {
+    "es": "Aún no tenemos fotos de muestra de este tipo de carga. Pídalas por WhatsApp.",
+    "en": "No sample-truck photos for this load type yet. Ask on WhatsApp."
+   },
+   "photos": []
+  }
+ },
+ "loads": [
+  {
+   "id": "LP-3EZX",
+   "po": null,
+   "retailer": "Liquidation Pros",
+   "program": {
+    "es": "Mercancía general (devoluciones y retiros de anaquel)",
+    "en": "General Merchandise (customer returns and shelf pulls)"
+   },
+   "title": {
+    "es": "Tráiler completo · Mucha ropa",
+    "en": "Full Truckload · Clothing-heavy"
+   },
+   "status": "available",
+   "listing": "public",
+   "units": 8765,
+   "pallets": "26",
+   "weight_lb": null,
+   "price_pickup": null,
+   "price_delivered": null,
+   "condition_code": "returns_mixed",
+   "location": {
+    "name": "Liquidation Pros",
+    "city": "San Antonio",
+    "state": "TX"
+   },
+   "freight_control": "buyer",
+   "listed": "2026-12-15",
+   "photos": [],
+   "sample": "gm",
+   "cover": 1,
+   "video": null,
+   "manifest": [],
+   "manifest_status": "itemized",
+   "categories_seen": [],
+   "stats": {
+    "pallets_total": 26,
+    "pallets_unmanifested": 3,
+    "pallets_manifested": 23,
+    "pieces": 8765,
+    "retail": 140814.12,
+    "pct_retail": 9.23,
+    "clothing_pieces": 3670,
+    "clothing_pct": 41.9,
+    "price_per_piece": 1.48,
+    "mix": {
+     "clothing": 3670,
+     "gm": 4580,
+     "hba": 467,
+     "food": 48
+    }
+   },
+   "manifest_file": "data/manifests/LP-3EZX.json"
+  },
+  {
+   "id": "LP-8S4H",
+   "po": null,
+   "retailer": "Liquidation Pros",
+   "program": {
+    "es": "Mercancía general (devoluciones y retiros de anaquel)",
+    "en": "General Merchandise (customer returns and shelf pulls)"
+   },
+   "title": {
+    "es": "Tráiler completo · Mucha ropa",
+    "en": "Full Truckload · Clothing-heavy"
+   },
+   "status": "available",
+   "listing": "public",
+   "units": 17080,
+   "pallets": "26",
+   "weight_lb": null,
+   "price_pickup": null,
+   "price_delivered": null,
+   "condition_code": "returns_mixed",
+   "location": {
+    "name": "Liquidation Pros",
+    "city": "San Antonio",
+    "state": "TX"
+   },
+   "freight_control": "buyer",
+   "listed": "2026-12-15",
+   "photos": [],
+   "sample": "gm",
+   "cover": 3,
+   "video": null,
+   "manifest": [],
+   "manifest_status": "itemized",
+   "categories_seen": [],
+   "stats": {
+    "pallets_total": 26,
+    "pallets_unmanifested": 1,
+    "pallets_manifested": 25,
+    "pieces": 17080,
+    "retail": 168020.28,
+    "pct_retail": 7.74,
+    "clothing_pieces": 9356,
+    "clothing_pct": 54.8,
+    "price_per_piece": 0.76,
+    "mix": {
+     "clothing": 9356,
+     "gm": 6947,
+     "hba": 460,
+     "food": 317
+    }
+   },
+   "manifest_file": "data/manifests/LP-8S4H.json"
+  },
+  {
+   "id": "LP-P6D8",
+   "po": null,
+   "retailer": "Liquidation Pros",
+   "program": {
+    "es": "Mercancía general (devoluciones y retiros de anaquel)",
+    "en": "General Merchandise (customer returns and shelf pulls)"
+   },
+   "title": {
+    "es": "Tráiler completo · Mucha ropa",
+    "en": "Full Truckload · Clothing-heavy"
+   },
+   "status": "available",
+   "listing": "public",
+   "units": 17258,
+   "pallets": "26",
+   "weight_lb": null,
+   "price_pickup": null,
+   "price_delivered": null,
+   "condition_code": "returns_mixed",
+   "location": {
+    "name": "Liquidation Pros",
+    "city": "San Antonio",
+    "state": "TX"
+   },
+   "freight_control": "buyer",
+   "listed": "2026-12-15",
+   "photos": [],
+   "sample": "gm",
+   "cover": 4,
+   "video": null,
+   "manifest": [],
+   "manifest_status": "itemized",
+   "categories_seen": [],
+   "stats": {
+    "pallets_total": 26,
+    "pallets_unmanifested": 0,
+    "pallets_manifested": 26,
+    "pieces": 17258,
+    "retail": 163383.02,
+    "pct_retail": 7.96,
+    "clothing_pieces": 8795,
+    "clothing_pct": 51.0,
+    "price_per_piece": 0.75,
+    "mix": {
+     "clothing": 8795,
+     "gm": 7098,
+     "hba": 990,
+     "food": 375
+    }
+   },
+   "manifest_file": "data/manifests/LP-P6D8.json"
+  },
+  {
+   "id": "LP-KH64",
+   "po": null,
+   "retailer": "Liquidation Pros",
+   "program": {
+    "es": "Mercancía general (devoluciones y retiros de anaquel)",
+    "en": "General Merchandise (customer returns and shelf pulls)"
+   },
+   "title": {
+    "es": "Tráiler completo · Mucha ropa",
+    "en": "Full Truckload · Clothing-heavy"
+   },
+   "status": "available",
+   "listing": "public",
+   "units": 15308,
+   "pallets": "26",
+   "weight_lb": null,
+   "price_pickup": null,
+   "price_delivered": null,
+   "condition_code": "returns_mixed",
+   "location": {
+    "name": "Liquidation Pros",
+    "city": "San Antonio",
+    "state": "TX"
+   },
+   "freight_control": "buyer",
+   "listed": "2026-12-15",
+   "photos": [],
+   "sample": "gm",
+   "cover": 5,
+   "video": null,
+   "manifest": [],
+   "manifest_status": "itemized",
+   "categories_seen": [],
+   "stats": {
+    "pallets_total": 26,
+    "pallets_unmanifested": 0,
+    "pallets_manifested": 26,
+    "pieces": 15308,
+    "retail": 150246.17,
+    "pct_retail": 8.65,
+    "clothing_pieces": 8705,
+    "clothing_pct": 56.9,
+    "price_per_piece": 0.85,
+    "mix": {
+     "clothing": 8705,
+     "gm": 5725,
+     "hba": 637,
+     "food": 241
+    }
+   },
+   "manifest_file": "data/manifests/LP-KH64.json"
+  },
+  {
+   "id": "SM-BB1",
+   "po": null,
+   "retailer": "Liquidation Pros",
+   "program": {
+    "es": "Mercancía general (devoluciones y retiros de anaquel)",
+    "en": "General Merchandise (customer returns and shelf pulls)"
+   },
+   "title": {
+    "es": "Tráiler completo · Mucha ropa",
+    "en": "Full Truckload · Clothing-heavy"
+   },
+   "status": "sold",
+   "listing": "sample",
+   "units": 9587,
+   "pallets": "26",
+   "weight_lb": null,
+   "price_pickup": null,
+   "price_delivered": null,
+   "condition_code": "returns_mixed",
+   "location": {
+    "name": "Liquidation Pros",
+    "city": "San Antonio",
+    "state": "TX"
+   },
+   "freight_control": "buyer",
+   "listed": "2026-12-18",
+   "photos": [],
+   "sample": "gm",
+   "cover": 2,
+   "video": null,
+   "manifest": [],
+   "manifest_status": "itemized",
+   "categories_seen": [],
+   "stats": {
+    "pallets_total": 26,
+    "pallets_unmanifested": 5,
+    "pallets_manifested": 21,
+    "pieces": 9587,
+    "retail": 129367.2,
+    "pct_retail": 10.05,
+    "clothing_pieces": 4233,
+    "clothing_pct": 44.2,
+    "price_per_piece": 1.36,
+    "mix": {
+     "clothing": 4233,
+     "gm": 4869,
+     "hba": 386,
+     "food": 99
+    }
+   },
+   "manifest_file": "data/manifests/SM-BB1.json",
+   "category_line": "bigbox",
+   "pickup_known": true,
+   "sold": true
+  },
+  {
+   "id": "SM-BB2",
+   "po": null,
+   "retailer": "Liquidation Pros",
+   "program": {
+    "es": "Mercancía general (devoluciones y retiros de anaquel)",
+    "en": "General Merchandise (customer returns and shelf pulls)"
+   },
+   "title": {
+    "es": "Tráiler completo · Mercancía general",
+    "en": "Full Truckload · General merchandise"
+   },
+   "status": "sold",
+   "listing": "sample",
+   "units": 15376,
+   "pallets": "26",
+   "weight_lb": null,
+   "price_pickup": null,
+   "price_delivered": null,
+   "condition_code": "returns_mixed",
+   "location": {
+    "name": "Liquidation Pros",
+    "city": "San Antonio",
+    "state": "TX"
+   },
+   "freight_control": "buyer",
+   "listed": "2026-12-18",
+   "photos": [],
+   "sample": "gm",
+   "cover": 6,
+   "video": null,
+   "manifest": [],
+   "manifest_status": "itemized",
+   "categories_seen": [],
+   "stats": {
+    "pallets_total": 26,
+    "pallets_unmanifested": 3,
+    "pallets_manifested": 23,
+    "pieces": 15376,
+    "retail": 169593.26,
+    "pct_retail": 7.67,
+    "clothing_pieces": 5196,
+    "clothing_pct": 33.8,
+    "price_per_piece": 0.85,
+    "mix": {
+     "clothing": 5196,
+     "gm": 9283,
+     "hba": 468,
+     "food": 429
+    }
+   },
+   "manifest_file": "data/manifests/SM-BB2.json",
+   "category_line": "bigbox",
+   "pickup_known": true,
+   "sold": true
+  },
+  {
+   "id": "SM-GM1",
+   "po": null,
+   "retailer": "Liquidation Pros",
+   "program": {
+    "es": "Mercancía general (devoluciones)",
+    "en": "General merchandise (returns)"
+   },
+   "title": {
+    "es": "Tráiler de devoluciones · Mercancía general y electrónicos",
+    "en": "Returns truckload · General merchandise and electronics"
+   },
+   "status": "sold",
+   "listing": "sample",
+   "units": 2536,
+   "pallets": null,
+   "weight_lb": null,
+   "price_pickup": null,
+   "price_delivered": null,
+   "condition_code": "returns_mixed",
+   "location": {
+    "name": "Liquidation Pros",
+    "city": "Texas",
+    "state": "TX"
+   },
+   "freight_control": "buyer",
+   "listed": "2026-12-18",
+   "photos": [],
+   "sample": "gm",
+   "cover": 1,
+   "video": null,
+   "manifest": [
+    {
+     "category": {
+      "es": "Mercancía general",
+      "en": "General Merchandise"
+     },
+     "units": 1682,
+     "retail": 53565.2,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Electrónicos",
+      "en": "Electronics"
+     },
+     "units": 417,
+     "retail": 12325.74,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Libros y medios",
+      "en": "Books & Media"
+     },
+     "units": 177,
+     "retail": 4046.29,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Hogar y almacenaje",
+      "en": "Home & Storage"
+     },
+     "units": 58,
+     "retail": 2193.07,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Muebles",
+      "en": "Furniture"
+     },
+     "units": 30,
+     "retail": 1939.46,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Aire libre y deportes",
+      "en": "Outdoor & Sporting Goods"
+     },
+     "units": 103,
+     "retail": 1774.57,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Juguetes y juegos",
+      "en": "Toys & Games"
+     },
+     "units": 27,
+     "retail": 773.99,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Ropa y calzado",
+      "en": "Apparel & Footwear"
+     },
+     "units": 12,
+     "retail": 405.82,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Belleza y cuidado personal",
+      "en": "Beauty & Personal Care"
+     },
+     "units": 8,
+     "retail": 247.45,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Oficina y escuela",
+      "en": "Office & School Supplies"
+     },
+     "units": 12,
+     "retail": 244.69,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Bebé y niños",
+      "en": "Baby & Kids Gear"
+     },
+     "units": 4,
+     "retail": 95.6,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Cocina y comedor",
+      "en": "Kitchen & Dining"
+     },
+     "units": 6,
+     "retail": 89.42,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    }
+   ],
+   "manifest_status": "itemized",
+   "categories_seen": [],
+   "stats": {
+    "pallets_total": null,
+    "pallets_unmanifested": 0,
+    "pallets_manifested": null,
+    "pieces": 2536,
+    "retail": 77701.3,
+    "pct_retail": null,
+    "clothing_pieces": 12,
+    "clothing_pct": 0.5,
+    "price_per_piece": null,
+    "mix": {
+     "clothing": 12,
+     "hba": 8,
+     "gm": 2516
+    }
+   },
+   "manifest_file": "data/manifests/SM-GM1.json",
+   "category_line": "gm",
+   "pickup_known": false,
+   "sold": true
+  },
+  {
+   "id": "SM-GM2",
+   "po": null,
+   "retailer": "Liquidation Pros",
+   "program": {
+    "es": "Mercancía general (devoluciones)",
+    "en": "General merchandise (returns)"
+   },
+   "title": {
+    "es": "Tráiler de devoluciones · Mercancía general y electrónicos",
+    "en": "Returns truckload · General merchandise and electronics"
+   },
+   "status": "sold",
+   "listing": "sample",
+   "units": 2144,
+   "pallets": null,
+   "weight_lb": null,
+   "price_pickup": null,
+   "price_delivered": null,
+   "condition_code": "returns_mixed",
+   "location": {
+    "name": "Liquidation Pros",
+    "city": "Texas",
+    "state": "TX"
+   },
+   "freight_control": "buyer",
+   "listed": "2026-12-18",
+   "photos": [],
+   "sample": "gm",
+   "cover": 3,
+   "video": null,
+   "manifest": [
+    {
+     "category": {
+      "es": "Mercancía general",
+      "en": "General Merchandise"
+     },
+     "units": 1665,
+     "retail": 42316.87,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Muebles",
+      "en": "Furniture"
+     },
+     "units": 52,
+     "retail": 7375.37,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Electrónicos",
+      "en": "Electronics"
+     },
+     "units": 163,
+     "retail": 4901.16,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Hogar y almacenaje",
+      "en": "Home & Storage"
+     },
+     "units": 75,
+     "retail": 3110.84,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Aire libre y deportes",
+      "en": "Outdoor & Sporting Goods"
+     },
+     "units": 30,
+     "retail": 1767.41,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Bebé y niños",
+      "en": "Baby & Kids Gear"
+     },
+     "units": 47,
+     "retail": 873.13,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Juguetes y juegos",
+      "en": "Toys & Games"
+     },
+     "units": 26,
+     "retail": 641.14,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Cocina y comedor",
+      "en": "Kitchen & Dining"
+     },
+     "units": 53,
+     "retail": 334.37,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Ropa y calzado",
+      "en": "Apparel & Footwear"
+     },
+     "units": 9,
+     "retail": 211.44,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Automotriz",
+      "en": "Automotive"
+     },
+     "units": 5,
+     "retail": 165.09,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Oficina y escuela",
+      "en": "Office & School Supplies"
+     },
+     "units": 11,
+     "retail": 105.9,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "category": {
+      "es": "Belleza y cuidado personal",
+      "en": "Beauty & Personal Care"
+     },
+     "units": 8,
+     "retail": 79.64,
+     "note": {
+      "es": "",
+      "en": ""
+     }
+    }
+   ],
+   "manifest_status": "itemized",
+   "categories_seen": [],
+   "stats": {
+    "pallets_total": null,
+    "pallets_unmanifested": 0,
+    "pallets_manifested": null,
+    "pieces": 2144,
+    "retail": 61882.36,
+    "pct_retail": null,
+    "clothing_pieces": 9,
+    "clothing_pct": 0.4,
+    "price_per_piece": null,
+    "mix": {
+     "clothing": 9,
+     "hba": 8,
+     "gm": 2127
+    }
+   },
+   "manifest_file": "data/manifests/SM-GM2.json",
+   "category_line": "gm",
+   "pickup_known": false,
+   "sold": true
+  }
+ ],
+ "pricing": {
+  "flat_usd": 13000,
+  "note": "Single price setting for the whole site. Number = flat USD per truck plus shipping. null = show 'Ask for volume price'. Samples never show a per-truck price."
+ }
+}

@@ -45,8 +45,9 @@ p { margin: 0 0 1em; }
 .brand .mark svg { display: block; width: 100%; height: 100%; }
 .brand { white-space: nowrap; text-transform: uppercase; }
 .brand small { display: none; font-weight: 500; font-size: .7rem; color: #bdbdbd; letter-spacing: .04em; text-transform: uppercase; }
-@media (min-width: 560px) { .brand small { display: block; } }
-.nav { display: none; gap: 1.25rem; margin-left: auto; }
+@media (min-width: 1500px) { .brand small { display: block; } } /* keep header on one row (nav has 9 items) */
+@media (min-width: 1180px) { .hdr .wrap { flex-wrap: nowrap; } .nav a { font-size: .9rem; white-space: nowrap; } }
+.nav { display: none; gap: 1rem; margin-left: auto; }
 .nav a { color: #e8e8e8; text-decoration: none; font-size: .95rem; padding: .5rem 0; }
 .nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .hdr-actions { margin-left: auto; display: flex; gap: .5rem; align-items: center; }
@@ -359,7 +360,7 @@ input, select, textarea { min-width: 0; max-width: 100%; }
 .card.lot .ph { aspect-ratio: 16/9; }
 .card.lot .ph { display: block; overflow: hidden; }
 .card.lot .ph > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.card.lot .ph > img { object-position: center 35%; }
+.card.lot .ph > img { object-position: center 70%; } /* portrait pallet photos: show the stacked product, not the top */
 
 /* email signup */
 #signup .form { max-width: 720px; margin-inline: auto; }
