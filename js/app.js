@@ -185,7 +185,7 @@
       pct_note: "% del valor = precio del tráiler ÷ valor de tienda del manifiesto. Las tarimas sin manifiesto no entran en este %.",
       items_h: "Lista de artículos", items_search: "Buscar artículo", items_search_ph: "Artículo o UPC", items_sort: "Ordenar", items_loading: "Cargando la lista…", items_error: "No se pudo cargar la lista. Pídala por WhatsApp.",
       isort_value: "Valor total", isort_unit: "Precio de tienda unitario", isort_qty: "Cantidad", isort_az: "A–Z",
-      i_item: "Artículo", i_qty: "Cant.", i_unit: "Precio tienda", i_ext: "Valor total", i_showing: "Mostrando", i_of: "de", i_lines: "artículos", i_prev: "Anterior", i_next: "Siguiente", i_page: "Página", i_empty: "Ningún artículo coincide con la búsqueda.",
+      dl_csv: "Descargar manifiesto (CSV)", i_item: "Artículo", i_qty: "Cant.", i_unit: "Precio tienda", i_ext: "Valor total", i_showing: "Mostrando", i_of: "de", i_lines: "artículos", i_prev: "Anterior", i_next: "Siguiente", i_page: "Página", i_empty: "Ningún artículo coincide con la búsqueda.",
       items_sum: "líneas de artículo", unm_note: "Este tráiler no tiene manifiesto: se cobra por tarima ($450 c/u) y no hay lista de contenido. Se vende tal como llega.",
       list_sold: "La lista de artículos solo se publica mientras la carga está disponible.",
       avail_h2: "Disponibles ahora", avail_sub: "Camiones reales que tenemos hoy. Precio fijo, recoja en Texas.", avail_none: "Ahora no hay camiones disponibles. Escríbanos por WhatsApp y le decimos qué llega esta semana.",
@@ -350,7 +350,7 @@
       pct_note: "% of retail = truckload price ÷ retail value of the manifest. Unmanifested pallets are not in this %.",
       items_h: "Item list", items_search: "Search items", items_search_ph: "Item or UPC", items_sort: "Sort", items_loading: "Loading the item list…", items_error: "Could not load the item list. Ask for it on WhatsApp.",
       isort_value: "Total retail", isort_unit: "Unit retail", isort_qty: "Quantity", isort_az: "A–Z",
-      i_item: "Item", i_qty: "Qty", i_unit: "Unit retail", i_ext: "Total retail", i_showing: "Showing", i_of: "of", i_lines: "items", i_prev: "Previous", i_next: "Next", i_page: "Page", i_empty: "No items match your search.",
+      dl_csv: "Download manifest (CSV)", i_item: "Item", i_qty: "Qty", i_unit: "Unit retail", i_ext: "Total retail", i_showing: "Showing", i_of: "of", i_lines: "items", i_prev: "Previous", i_next: "Next", i_page: "Page", i_empty: "No items match your search.",
       items_sum: "item lines", unm_note: "This truck has no manifest: it is priced per pallet ($450 each) and there is no item list. Sold as it arrives.",
       list_sold: "The item list is only published while the load is available.",
       avail_h2: "Available now", avail_sub: "Real trucks we have today. Fixed price, pick up in Texas.", avail_none: "No trucks available right now. Message us on WhatsApp and we will tell you what lands this week.",
@@ -758,6 +758,17 @@
         <label>${esc(t("items_sort"))}<select data-k="sort">${[["unit", "isort_unit"], ["low", "isort_low"], ["value", "isort_value"], ["qty", "isort_qty"], ["az", "isort_az"]].map((o) => opt(o[0], t(o[1]), state.sort)).join("")}</select></label></div><div data-res></div>`;
       host.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => { state[el.dataset.k] = el.dataset.k === "min" ? Number(el.value) : el.value; state.page = 0; results(); }));
       results();
+      const dl = document.createElement("button");
+      dl.type = "button"; dl.className = "btn btn-line btn-sm"; dl.textContent = "⬇ " + t("dl_csv");
+      dl.addEventListener("click", () => {
+        const q = (v) => '"' + String(v).replace(/"/g, '""') + '"';
+        const csv = [[t("i_item"), t("i_cat"), "UPC", t("i_qty"), t("i_unit"), t("i_ext")]].concat(rows.map((x) => [x[0], t(CAT_KEY[x[3]]), x[4], x[1], x[2].toFixed(2), (x[1] * x[2]).toFixed(2)])).map((r) => r.map(q).join(",")).join("\r\n");
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" }));
+        a.download = "manifest_" + load.id + ".csv";
+        document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+      host.insertBefore(dl, host.querySelector("[data-res]"));
     };
     const p2 = itemsCache[load.manifest_file] || (itemsCache[load.manifest_file] = fetch(load.manifest_file).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
     p2.then(draw).catch(() => { delete itemsCache[load.manifest_file]; host.innerHTML = `<div class="notice">${esc(t("items_error"))}</div>`; });
