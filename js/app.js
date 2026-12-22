@@ -28,6 +28,33 @@
   document.addEventListener("submit", function (e) {
     gtag("event", "generate_lead", { form_id: (e.target && e.target.id) || "form", page_path: location.pathname });
   }, true);
+  /* Click map: one GA4 event per button (tap_<section>_<button>), per section seen (see_<section>), per form started (start_<form>).
+     Names carry the detail, so they show in GA4 with no setup. Never sends what people type. */
+  const trackName = function (s) { return s.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").slice(0, 40).replace(/_$/, ""); };
+  document.addEventListener("click", function (e) {
+    const el = e.target.closest && e.target.closest("a, button");
+    if (!el) return;
+    const box = el.closest("section[id], form[id], header, footer");
+    const what = el.dataset.i18n || (el.dataset.lang && "lang_" + el.dataset.lang) || (el.hasAttribute("data-wa") && "whatsapp") || (el.hasAttribute("data-tel") && "call") || (el.hasAttribute("data-mail") && "email") || el.id || (el.getAttribute("href") || "button").split(/[?#]/)[0] || "button";
+    gtag("event", trackName("tap_" + (box ? box.id || box.tagName : "page") + "_" + what), { page_path: location.pathname });
+  }, true);
+  const started = {};
+  document.addEventListener("focusin", function (e) {
+    const f = e.target.closest && e.target.closest("form");
+    if (!f || started[f.id]) return;
+    started[f.id] = 1;
+    gtag("event", trackName("start_" + (f.id || "form")), { page_path: location.pathname });
+  });
+  if ("IntersectionObserver" in window) {
+    const seen = new IntersectionObserver(function (rows) {
+      rows.forEach(function (r) {
+        if (!r.isIntersecting) return;
+        seen.unobserve(r.target);
+        gtag("event", trackName("see_" + r.target.id), { page_path: location.pathname });
+      });
+    }, { rootMargin: "0px 0px -40% 0px" });
+    document.querySelectorAll("section[id]").forEach(function (s) { seen.observe(s); });
+  }
   const FREIGHTQUOTE_URL = "https://www.freightquote.com/"; // no-signup instant quote; URL params not verified, so we give a copyable summary
 
   /* ---------- i18n dictionary (single source for both languages) ---------- */
