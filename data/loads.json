@@ -297,7 +297,7 @@
         "es": "Tráiler completo · Mucha ropa",
         "en": "Full Truckload · Clothing-heavy"
       },
-      "status": "available",
+      "status": "hidden",
       "listing": "public",
       "units": 15308,
       "pallets": "26",
